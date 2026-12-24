@@ -66,7 +66,7 @@
   }
 
   /* ---- small pieces ---- */
-  const kana = (p) => esc(p.hiragana).replace(/ /g, " ");
+  const kana = (p) => esc(p.hiragana);
   const jpLines = (p) => esc(p.japanese).replace(/、/g, "、<wbr>");
   const soundButtons = (id) => `<div class="sound"><button data-act="say" data-id="${id}"><span aria-hidden="true">🔊</span> Normal</button><button data-act="slow" data-id="${id}"><span aria-hidden="true">🐢</span> Slow</button></div>`;
   const star = (id) => `<button class="star" data-act="fav" data-id="${id}" aria-pressed="${isFav(id)}" aria-label="Favourite">${isFav(id) ? "★" : "☆"}</button>`;
