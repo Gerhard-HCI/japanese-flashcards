@@ -116,6 +116,9 @@
       for (const k in x.data) if (/^[cdfs]:[\w:-]{1,40}$/.test(k) && x.data[k] && typeof x.data[k] === "object") { good[k] = x.data[k]; n++; }
       put(good); return n;
     },
+    /* Browsers keep http and https progress apart, so the http page hands its own over in the address. */
+    carry: () => btoa(unescape(encodeURIComponent(JSON.stringify({ app: "japanese-flashcards", data: mem.data, sync: mem.sync ? mem.sync.url : "" })))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""),
+    uncarry: (t) => decodeURIComponent(escape(atob(t.replace(/-/g, "+").replace(/_/g, "/")))),
     onChange: (f) => listeners.push(f),
     start: () => later(50),
   };

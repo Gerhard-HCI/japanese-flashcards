@@ -21,7 +21,7 @@
   const phraseLevel = (p) => skills(p).length === 1 ? lvl(p, "l") : SRS.together(lvl(p, "s"), lvl(p, "l"));
   const started = (p) => skills(p).some((k) => SRS.studied(rec(p.id, k)));
   const LABEL = { new: "Not yet studied", struggling: "Struggling", learning: "Learning", familiar: "Familiar", mastered: "Mastered" };
-  const RATE = [null, { n: "Again", m: "Didn't know it", c: "again" }, { n: "Hard", m: "Struggled", c: "hard" }, { n: "Good", m: "Remembered", c: "good" }, { n: "Easy", m: "Knew it at once", c: "easy" }];
+  const RATE = [null, { n: "Again", m: "Didn't know", c: "again" }, { n: "Hard", m: "Struggled", c: "hard" }, { n: "Good", m: "Remembered", c: "good" }, { n: "Easy", m: "Instantly", c: "easy" }];
 
   /* ---- numbers ---- */
   const dayRec = (key) => { const r = Store.get("d:" + key), o = { n: 0, ok: 0, w: 0 }; if (r) for (const k in r.c) for (const f in o) o[f] += r.c[k][f] || 0; return o; };
@@ -67,7 +67,7 @@
 
   /* ---- small pieces ---- */
   const kana = (p) => esc(p.hiragana);
-  const jpLines = (p) => esc(p.japanese).replace(/、/g, "、<wbr>");
+  const jpLines = (p) => esc(p.split || p.japanese).replace(/ /g, "<wbr>");
   const soundButtons = (id) => `<div class="sound"><button data-act="say" data-id="${id}"><span aria-hidden="true">🔊</span> Normal</button><button data-act="slow" data-id="${id}"><span aria-hidden="true">🐢</span> Slow</button></div>`;
   const star = (id) => `<button class="star" data-act="fav" data-id="${id}" aria-pressed="${isFav(id)}" aria-label="Favourite">${isFav(id) ? "★" : "☆"}</button>`;
   const bar = (x) => `<span class="bar" role="img" aria-label="${SRS.LEVELS.map((l) => LABEL[l] + " " + x.t[l]).join(", ")}">${["mastered", "familiar", "learning", "struggling"].map((l) => x.t[l] ? `<i class="${l}" style="width:${x.t[l] / x.total * 100}%"></i>` : "").join("")}</span>`;
@@ -278,8 +278,8 @@ ${sw("kana", "Show hiragana", "You can still tap to show or hide it on any card"
 ${on ? `<div class="acts"><button data-act="syncnow">Sync now</button><button data-act="copylink">Copy link for another device</button><button class="danger" data-act="unsync">Disconnect this device</button></div><p class="small">Open the link on your other device, or paste it into this same place there. Keep it to yourself: whoever has it can change your progress.</p>`
       : `<label class="field">Sync link or web app address<input id="syncurl" type="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://script.google.com/macros/s/…/exec"></label><div class="acts"><button class="solid" data-act="connect">Connect</button></div>
 <details><summary>Set up sync once, on a computer</summary><ol><li>Open <a href="https://script.google.com/home/projects/create" target="_blank" rel="noopener">a new Google Apps Script project</a> in your own Google account.</li><li>Delete what's there and paste the script. <button class="inline" data-act="copyscript">Copy the script</button></li><li>Save, then choose <b>Deploy</b>, <b>New deployment</b>, and the type <b>Web app</b>.</li><li>Set <b>Execute as</b> to Me and <b>Who has access</b> to Anyone, then deploy. Approve it if Google asks.</li><li>Copy the web app address, paste it above and press Connect.</li></ol><p>The script holds only your study progress. It can't see your mail or files.</p></details>`}</div>
-<h2>Backup</h2><div class="box"><p>A backup file holds all your progress. Restoring adds it to what's here and never removes newer answers.</p><div class="acts"><button data-act="backup">Save a backup file</button><label class="btn">Restore from a file<input id="restore" type="file" accept="application/json,.json"></label></div></div>
-<h2>On your home screen</h2><div class="box"><p>In Safari on iPhone or iPad, tap Share, then Add to Home Screen. Safari can clear a website's saved data after seven days without a visit, and a home screen app is exempt. The app keeps its own progress, so connect sync inside it too.</p></div>
+<h2>Backup</h2><div class="box"><p>A backup file holds all your progress. Restoring adds it to what's here and never removes newer answers.</p><div class="acts"><button data-act="backup">Save a backup file</button><label class="btn">Restore from a file<input id="restore" type="file" accept="application/json,.json"></label></div>${location.protocol === "https:" && !accuracy().n ? `<p class="small">Studied here before the address was secure? <a href="http://${esc(location.host)}/">Bring that progress over</a>.</p>` : ""}</div>
+<h2>On your home screen</h2><div class="box">${location.protocol === "http:" ? "<p><b>Wait with this until the address starts with https.</b> Your progress will move over by itself, but a home screen app made now would stay behind.</p>" : ""}<p>In Safari on iPhone or iPad, tap Share, then Add to Home Screen. Safari can clear a website's saved data after seven days without a visit, and a home screen app is exempt. The app keeps its own progress, so connect sync inside it too.</p></div>
 <h2>Start over</h2><div class="box"><div class="acts"><button class="danger" data-act="resetall">Reset every phrase</button></div></div></section>`;
     if (!script) fetch("sync/Code.gs").then((r) => r.ok ? r.text() : "").then((t) => { script = t; }).catch(() => {});
   }
@@ -298,7 +298,7 @@ ${on ? `<div class="acts"><button data-act="syncnow">Sync now</button><button da
     if (!keep) scrollTo(0, 0);
     drawNotice();
   }
-  function leave() { session = null; Speech.stop(); route(); }
+  function leave() { session = null; Speech.stop(); route(); moveToSecure(); }
   function offerSync() {
     if (!/^#sync=/.test(location.hash)) return;
     const url = Store.readAddress(location.hash);
@@ -309,6 +309,33 @@ ${on ? `<div class="acts"><button data-act="syncnow">Sync now</button><button da
     sheet.showModal();
   }
 
+  /* The first days ran on http, before the address had its certificate. Once https answers, move there with all progress. */
+  let moving = false;
+  async function moveToSecure() {
+    if (location.protocol !== "http:" || moving) return;
+    moving = true;
+    try {
+      const stop = new AbortController(), t = setTimeout(() => stop.abort(), 8000);
+      await fetch("https://" + location.host + location.pathname + "icon-180.png?" + Date.now(), { mode: "no-cors", cache: "no-store", signal: stop.signal });
+      clearTimeout(t);
+      if (session || sheet.open) return;
+      Store.refresh();
+      location.replace("https://" + location.host + location.pathname + "#carry=" + Store.carry());
+    } catch (e) { /* not ready yet */ } finally { moving = false; }
+  }
+  function arrive() {
+    const m = location.hash.match(/^#carry=([\w-]+)$/); if (!m) return;
+    const own = document.referrer.indexOf("http://" + location.host + "/") === 0;
+    history.replaceState(null, "", location.pathname);
+    let text, x; try { text = Store.uncarry(m[1]); x = JSON.parse(text); } catch (e) { return; }
+    if (!x.data || !Object.keys(x.data).length) return;
+    if (own) { Store.restore(text); if (x.sync && !Store.syncing.on) Store.connect(x.sync); toast("This is the secure address now. Your progress came with you.", 6000); return; }
+    arriving = text;
+    sheet.innerHTML = `<div class="inner"><h2>Add this progress?</h2><p>This link holds study progress from the old address. Add it only if the link is your own.</p><div class="acts"><button class="solid" data-act="takecarry">Add it</button><button data-act="close">Not now</button></div></div>`;
+    sheet.showModal();
+  }
+  let arriving = "";
+
   async function connect(text, btn) {
     btn.disabled = true; const label = btn.textContent; btn.textContent = "Connecting…";
     const problem = await Store.connect(text);
@@ -318,6 +345,7 @@ ${on ? `<div class="acts"><button data-act="syncnow">Sync now</button><button da
   }
 
   const acts = {
+    takecarry() { const n = Store.restore(arriving); sheet.close(); toast(plural(n, "record") + " added."); },
     study: (b) => start(b.dataset.mode, b.dataset.cat),
     one: (b) => start("one", null, [{ id: b.dataset.id, sk: b.dataset.sk }]),
     reveal() { const s = session; if (!s || !s.card || s.open) return; s.open = true; study(); if (s.card.sk === "s" && settings().auto && Speech.status !== "none" && Speech.status !== "unsupported") play(s.card.id); },
@@ -373,7 +401,7 @@ ${on ? `<div class="acts"><button data-act="syncnow">Sync now</button><button da
   fetch("phrases.json").then((r) => { if (!r.ok) throw 0; return r.json(); }).then((d) => {
     phrases = d.phrases; groups = d.situations.filter((g) => phrases.some((p) => p.situation === g.id));
     phrases.forEach((p) => { byId[p.id] = p; });
-    offerSync(); route(); Store.start();
+    offerSync(); arrive(); route(); Store.start(); moveToSecure();
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   }).catch(() => { main.innerHTML = '<p class="wrap page">The phrases didn\'t load. Check your connection and reload the page.</p>'; });
 })();
