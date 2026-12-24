@@ -286,7 +286,7 @@ ${on ? `<div class="acts"><button data-act="syncnow">Sync now</button><button da
   }
   async function copy(text, done) {
     try { await navigator.clipboard.writeText(text); toast(done); }
-    catch (e) { sheet.innerHTML = `<div class="inner"><h2>Copy this</h2><textarea readonly rows="10">${esc(text)}</textarea><div class="acts"><button data-act="close">Close</button></div></div>`; if (!sheet.open) sheet.showModal(); $("textarea", sheet).select(); }
+    catch (e) { sheet.innerHTML = `<div class="inner"><h2>Copy this</h2><textarea readonly rows="10">${esc(text)}</textarea><div class="acts"><button data-act="close">Close</button></div></div>`; if (!sheet.open) sheet.showModal(); const t = $("textarea", sheet); t.focus(); t.setSelectionRange(0, text.length); let ok = false; try { ok = document.execCommand("copy"); } catch (x) {} if (ok) { sheet.close(); toast(done); } }
   }
 
   /* ---- moving around ---- */
