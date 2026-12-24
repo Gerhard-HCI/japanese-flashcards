@@ -4,7 +4,7 @@
   const synth = window.speechSynthesis, can = !!(synth && window.SpeechSynthesisUtterance);
   const VKEY = "jpfc.voice";
   let voices = [], asked = false, current = null;
-  const listeners = [];
+  const listeners = [], silent = [];
   const rank = (v) => /siri|premium|enhanced|natural|neural/i.test(v.name) ? 0 : /google|kyoko|o-?ren|hattori|nanami|haruka/i.test(v.name) ? 1 : 2;
   function load() {
     if (!can) return;
@@ -31,16 +31,28 @@
       const s = this.status;
       if (s === "unsupported" || s === "none") return false;
       if (synth.speaking || synth.pending) synth.cancel();
-      const u = new SpeechSynthesisUtterance(phrase.say || spoken(phrase.japanese)), v = chosen();
-      u.lang = "ja-JP"; if (v) { u.voice = v; u.lang = v.lang.replace("_", "-"); }
-      u.rate = slow ? 0.55 : 1;
-      u.onend = () => { if (current === u) current = null; done && done(true); };
-      u.onerror = (e) => { if (current === u) current = null; done && done(e.error === "interrupted" || e.error === "canceled"); };
-      current = u; // kept so the browser does not drop it halfway
-      synth.speak(u);
+      if (synth.paused && synth.resume) synth.resume();
+      this.speak(phrase, slow, done, false);
       return true;
     },
-    stop() { if (can) synth.cancel(); },
+    speak(phrase, slow, done, again) {
+      const u = new SpeechSynthesisUtterance(phrase.say || spoken(phrase.japanese)), v = again ? null : chosen();
+      u.lang = "ja-JP"; if (v) { u.voice = v; u.lang = v.lang.replace("_", "-"); }
+      u.rate = slow ? 0.55 : 1;
+      let began = false, over = false;
+      const failed = () => { // once more with the device's default Japanese voice, then say so on the page
+        if (over || current !== u) return; over = true; current = null;
+        if (!again) this.speak(phrase, slow, done, true); else { done && done(false); silent.forEach((f) => f()); }
+      };
+      u.onstart = () => { began = true; };
+      setTimeout(() => { if (!began && !synth.speaking && !synth.pending) failed(); }, 2500);
+      u.onend = () => { over = true; if (current === u) current = null; done && done(true); };
+      u.onerror = (e) => { if (e.error !== "interrupted" && e.error !== "canceled") return failed(); over = true; if (current === u) current = null; done && done(true); };
+      current = u; // kept so the browser does not drop it halfway
+      synth.speak(u);
+    },
+    stop() { current = null; if (can && (synth.speaking || synth.pending)) synth.cancel(); },
+    onSilent: (f) => silent.push(f),
     onChange: (f) => listeners.push(f), spoken,
   };
 })();
