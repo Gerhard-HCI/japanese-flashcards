@@ -8,3 +8,5 @@ A static site for learning everyday Japanese phrases, served by GitHub Pages.
 - `speech.js`: speaks with the device's Japanese voice.
 - `app.js`, `style.css`, `index.html`: the pages.
 - `sync/Code.gs`: the Google Apps Script that holds synced progress in the owner's Google account. Never commit its web app address.
+
+When changing a script or the stylesheet, raise the `?v=` number in `index.html`, so browsers fetch the new files together.
