@@ -215,6 +215,7 @@
   }
   function play(id, slow) {
     drawNotice();
+    document.querySelectorAll(".sound .on").forEach((b) => b.classList.remove("on"));
     if (!Speech.say(byId[id], slow, (ok) => { document.querySelectorAll(".sound .on").forEach((b) => b.classList.remove("on")); })) {
       toast(Speech.status === "none" ? "No Japanese voice on this device. Settings explains how to add one." : "This browser can't speak."); return;
     }
@@ -272,13 +273,13 @@ ${line("Level", (r) => LABEL[SRS.level(r)])}${line("Attempts", (r) => SRS.counts
     main.innerHTML = `<section class="wrap page"><h1>Settings</h1>
 <h2>Studying</h2><div class="box"><label class="sw"><span><b>New phrases a day</b><span>Between 1 and 50</span></span><input id="perday" type="number" inputmode="numeric" min="1" max="50" value="${s.perDay}"></label>
 ${sw("kana", "Show hiragana", "You can still tap to show or hide it on any card", s.kana)}${sw("auto", "Play the sound with the answer", "When you turn over an English card", s.auto)}${sw("listen", "Listening cards in daily review", "A new phrase joins the day after you start it", s.listen)}</div>
-<h2 id="sound">Sound</h2><div class="box">${vs.length ? `<label class="sw"><span><b>Voice</b><span>Kept for this device</span></span><select id="voice">${vs.map((x) => `<option value="${esc(x.voiceURI)}" ${v && x.voiceURI === v.voiceURI ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select></label>${soundButtons("001")}` : `<p>${Speech.status === "unknown" ? "Looking for a Japanese voice…" : "No Japanese voice was found on this device."}</p>${soundButtons("001")}`}
-<p class="small">Hear nothing? Turn off silent mode (the bell in Control Center on iPhone and iPad), turn the volume up, then tap again.</p>
-<details ${Speech.status === "none" ? "open" : ""}><summary>Add or improve the Japanese voice</summary><ul><li><b>iPhone and iPad:</b> open Settings, search for “Voices”, then choose Japanese and download a voice. Enhanced voices sound best.</li><li><b>Mac:</b> open System Settings, Accessibility, then the spoken content section, and manage the system voices.</li><li><b>Windows:</b> open Settings, Time &amp; language, Speech, and add Japanese.</li><li><b>Android:</b> open Settings, search for “Text-to-speech”, and install Japanese voice data.</li></ul><p>Close and open this page afterwards.</p></details></div>
+<h2 id="sound">Sound</h2><div class="box"><label class="sw"><span><b>Voice</b><span>Kept for this device</span></span><select id="voice"><option value="${Speech.RECORDED}">Recorded voice</option>${vs.map((x) => `<option value="${esc(x.voiceURI)}" ${v === x.voiceURI ? "selected" : ""}>${esc(x.name)} (this device)</option>`).join("")}</select></label>${soundButtons("001")}
+<p class="small">The recorded voice plays in silent mode too, so other apps can stay quiet. This device's own voices may not. Hear nothing? Turn the volume up, then tap again.</p>
+<details ${Speech.status === "none" ? "open" : ""}><summary>Add or improve this device's own Japanese voice</summary><ul><li><b>iPhone and iPad:</b> open Settings, search for “Voices”, then choose Japanese and download a voice. Enhanced voices sound best.</li><li><b>Mac:</b> open System Settings, Accessibility, then the spoken content section, and manage the system voices.</li><li><b>Windows:</b> open Settings, Time &amp; language, Speech, and add Japanese.</li><li><b>Android:</b> open Settings, search for “Text-to-speech”, and install Japanese voice data.</li></ul><p>Close and open this page afterwards.</p></details></div>
 <h2 id="sync">Sync between your devices</h2><div class="box"><p id="syncstate" aria-live="polite">${esc(syncText())}</p>
 ${on ? `<div class="acts"><button data-act="syncnow">Sync now</button><button data-act="copylink">Copy link for another device</button><button class="danger" data-act="unsync">Disconnect this device</button></div><p class="small">Open the link on your other device, or paste it into this same place there. Keep it to yourself: whoever has it can change your progress.</p>`
       : `<label class="field">Sync link or web app address<input id="syncurl" type="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://script.google.com/macros/s/…/exec"></label><div class="acts"><button class="solid" data-act="connect">Connect</button></div>
-<details><summary>Set up sync once, on a computer</summary><ol><li>Open <a href="https://script.google.com/home/projects/create" target="_blank" rel="noopener">a new Google Apps Script project</a> in your own Google account.</li><li>Delete what's there and paste the script. <button class="inline" data-act="copyscript">Copy the script</button></li><li>Save, then choose <b>Deploy</b>, <b>New deployment</b>, and the type <b>Web app</b>.</li><li>Set <b>Execute as</b> to Me and <b>Who has access</b> to Anyone, then deploy. Approve it if Google asks.</li><li>Copy the web app address, paste it above and press Connect.</li></ol><p>The script holds only your study progress. It can't see your mail or files.</p></details>`}</div>
+<details><summary>Set up sync once, on a computer</summary><ol><li>Open <a href="https://script.google.com/home/projects/create" target="_blank" rel="noopener">a new Google Apps Script project</a> in your own Google account.</li><li>Select everything that's there, delete it, and paste the script in its place. <button class="inline" data-act="copyscript">Copy the script</button></li><li>Save, then choose <b>Deploy</b>, <b>New deployment</b>, and the type <b>Web app</b>.</li><li>Set <b>Execute as</b> to Me and <b>Who has access</b> to Anyone, then deploy. Approve it if Google asks.</li><li>Copy the web app address, paste it above and press Connect.</li></ol><p>The script holds only your study progress. It can't see your mail or files.</p></details>`}</div>
 <h2>Backup</h2><div class="box"><p>A backup file holds all your progress. Restoring adds it to what's here and never removes newer answers.</p><div class="acts"><button data-act="backup">Save a backup file</button><label class="btn">Restore from a file<input id="restore" type="file" accept="application/json,.json"></label></div>${location.protocol === "https:" && !accuracy().n ? `<p class="small">Studied here before the address was secure? <a href="http://${esc(location.host)}/">Bring that progress over</a>.</p>` : ""}</div>
 <h2>On your home screen</h2><div class="box">${location.protocol === "http:" ? "<p><b>Wait with this until the address starts with https.</b> Your progress will move over by itself, but a home screen app made now would stay behind.</p>" : ""}<p>In Safari on iPhone or iPad, tap Share, then Add to Home Screen. Safari can clear a website's saved data after seven days without a visit, and a home screen app is exempt. The app keeps its own progress, so connect sync inside it too.</p></div>
 <h2>Start over</h2><div class="box"><div class="acts"><button class="danger" data-act="resetall">Reset every phrase</button></div></div></section>`;
@@ -395,12 +396,13 @@ ${on ? `<div class="acts"><button data-act="syncnow">Sync now</button><button da
     if (!session && !sheet.open && page() === "home") home();
     drawNotice();
   });
-  Speech.onSilent(() => toast("No sound started. Turn off silent mode, turn the volume up, then tap 🔊 again.", 7000));
+  Speech.onSilent(() => toast("No sound started. Check your connection and the volume, then tap 🔊 again.", 7000));
+  Speech.onBlocked(() => toast("Tap 🔊 to hear it."));
   Speech.onChange(() => { if (!phrases.length) return; drawNotice(); if (!session && page() === "settings" && !sheet.open && !main.contains(document.activeElement)) settingsPage(); });
   let shown = SRS.dayKey(Date.now());
   document.addEventListener("visibilitychange", () => { const d = SRS.dayKey(Date.now()); if (!document.hidden && !session && d !== shown && page() === "home") { shown = d; home(); } });
 
-  fetch("phrases.json").then((r) => { if (!r.ok) throw 0; return r.json(); }).then((d) => {
+  fetch("phrases.json?v=8").then((r) => { if (!r.ok) throw 0; return r.json(); }).then((d) => {
     phrases = d.phrases; groups = d.situations.filter((g) => phrases.some((p) => p.situation === g.id));
     phrases.forEach((p) => { byId[p.id] = p; });
     offerSync(); arrive(); route(); Store.start(); moveToSecure();

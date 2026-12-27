@@ -10,7 +10,7 @@
   "romaji": "Optional helper",
   "note": "Usage note, or null",
   "use": "'say' = you say it, 'hear' = staff or others say it to you",
-  "audio": "Path to the sound file, e.g. audio/001.mp3; null until one exists",
+  "audio": "Path to the recording; the slow one has the same name with an s before .mp3",
   "split": "The written form with spaces where a line may break; only used for wrapping"
  },
  "situations": [
@@ -103,7 +103,7 @@
    "english": "Good morning.",
    "note": "With family and close friends, just おはよう.",
    "use": "say",
-   "audio": null
+   "audio": "audio/001.mp3"
   },
   {
    "id": "002",
@@ -114,7 +114,7 @@
    "english": "Hello. / Good afternoon.",
    "note": "From late morning until it gets dark.",
    "use": "say",
-   "audio": null
+   "audio": "audio/002.mp3"
   },
   {
    "id": "003",
@@ -125,7 +125,7 @@
    "english": "Good evening.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/003.mp3"
   },
   {
    "id": "004",
@@ -136,7 +136,7 @@
    "english": "It's been a while.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/004.mp3"
   },
   {
    "id": "005",
@@ -147,7 +147,7 @@
    "english": "How have you been?",
    "note": "For someone you haven't seen in a while, not a daily greeting.",
    "use": "say",
-   "audio": null
+   "audio": "audio/005.mp3"
   },
   {
    "id": "006",
@@ -158,7 +158,7 @@
    "english": "Thanks for your hard work.",
    "note": "The everyday greeting between people who work together.",
    "use": "say",
-   "audio": null
+   "audio": "audio/006.mp3"
   },
   {
    "id": "007",
@@ -169,7 +169,7 @@
    "english": "I'm heading off now.",
    "note": "Said when you leave before the others.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/007.mp3",
    "split": "お先に 失礼します"
   },
   {
@@ -181,7 +181,7 @@
    "english": "See you.",
    "note": "Casual. More polite: では、また.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/008.mp3",
    "split": "じゃあ、 また"
   },
   {
@@ -193,7 +193,7 @@
    "english": "See you tomorrow.",
    "note": "Casual. Add ね for a softer tone.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/009.mp3",
    "split": "また 明日"
   },
   {
@@ -205,7 +205,7 @@
    "english": "Take care. / Get home safely.",
    "note": "Said to the person who is leaving. More polite: お気をつけて.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/010.mp3",
    "split": "気を つけて"
   },
   {
@@ -217,7 +217,7 @@
    "english": "Good night.",
    "note": "Only at bedtime or when parting late at night.",
    "use": "say",
-   "audio": null
+   "audio": "audio/011.mp3"
   },
   {
    "id": "151",
@@ -228,7 +228,7 @@
    "english": "I've been well, thank you.",
    "note": "The polite reply to お元気ですか.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/151.mp3",
    "split": "おかげさまで、 元気です"
   },
   {
@@ -240,7 +240,7 @@
    "english": "Thanks for your hard work today.",
    "note": "Said when the work is finished or someone goes home.",
    "use": "say",
-   "audio": null
+   "audio": "audio/152.mp3"
   },
   {
    "id": "012",
@@ -251,7 +251,7 @@
    "english": "Thank you.",
    "note": "With friends, ありがとう.",
    "use": "say",
-   "audio": null
+   "audio": "audio/012.mp3"
   },
   {
    "id": "013",
@@ -262,7 +262,7 @@
    "english": "Thank you (for what you did).",
    "note": "For something that is now finished, like when leaving a shop.",
    "use": "say",
-   "audio": null
+   "audio": "audio/013.mp3"
   },
   {
    "id": "014",
@@ -273,7 +273,7 @@
    "english": "That was a big help.",
    "note": "For help you've already had.",
    "use": "say",
-   "audio": null
+   "audio": "audio/014.mp3"
   },
   {
    "id": "015",
@@ -284,7 +284,7 @@
    "english": "You're welcome.",
    "note": "A little formal. Many people just say いえいえ.",
    "use": "say",
-   "audio": null
+   "audio": "audio/015.mp3"
   },
   {
    "id": "016",
@@ -295,7 +295,7 @@
    "english": "Excuse me. / Sorry. / Thank you.",
    "note": "Gets attention, apologizes, or thanks someone for their trouble.",
    "use": "say",
-   "audio": null
+   "audio": "audio/016.mp3"
   },
   {
    "id": "017",
@@ -306,7 +306,7 @@
    "english": "I'm sorry.",
    "note": "More personal than すみません. Best with people you know.",
    "use": "say",
-   "audio": null
+   "audio": "audio/017.mp3"
   },
   {
    "id": "018",
@@ -317,7 +317,7 @@
    "english": "Sorry I'm late.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/018.mp3",
    "split": "遅れて すみません"
   },
   {
@@ -329,7 +329,7 @@
    "english": "Sorry to keep you waiting.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/019.mp3"
   },
   {
    "id": "020",
@@ -340,7 +340,7 @@
    "english": "Please. / Yes, please.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/020.mp3"
   },
   {
    "id": "021",
@@ -351,7 +351,7 @@
    "english": "Go ahead. / Here you are.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/021.mp3"
   },
   {
    "id": "022",
@@ -362,7 +362,7 @@
    "english": "Excuse me.",
    "note": "When entering or leaving a room, or ending a phone call.",
    "use": "say",
-   "audio": null
+   "audio": "audio/022.mp3"
   },
   {
    "id": "153",
@@ -373,7 +373,7 @@
    "english": "Thank you, as always.",
    "note": "For people who help you regularly.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/153.mp3",
    "split": "いつも ありがとうございます"
   },
   {
@@ -385,7 +385,7 @@
    "english": "That would be a big help. / That helps a lot.",
    "note": "For help you're getting now or about to get.",
    "use": "say",
-   "audio": null
+   "audio": "audio/154.mp3"
   },
   {
    "id": "155",
@@ -396,7 +396,7 @@
    "english": "I'm sorry about that.",
    "note": "For something that has already happened.",
    "use": "say",
-   "audio": null
+   "audio": "audio/155.mp3"
   },
   {
    "id": "156",
@@ -407,7 +407,7 @@
    "english": "Don't worry about it.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/156.mp3",
    "split": "気に しないでください"
   },
   {
@@ -419,7 +419,7 @@
    "english": "This is for you.",
    "note": "Said as you hand something over.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/157.mp3",
    "split": "これ、 どうぞ"
   },
   {
@@ -431,7 +431,7 @@
    "english": "Is this OK?",
    "note": "For asking if you may use, take or do something.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/158.mp3",
    "split": "これ、 いいですか"
   },
   {
@@ -443,7 +443,7 @@
    "english": "Yes.",
    "note": "Often only means \"I'm listening\".",
    "use": "say",
-   "audio": null
+   "audio": "audio/023.mp3"
   },
   {
    "id": "024",
@@ -454,7 +454,7 @@
    "english": "No.",
    "note": "Can sound blunt. To turn something down, 大丈夫です is softer.",
    "use": "say",
-   "audio": null
+   "audio": "audio/024.mp3"
   },
   {
    "id": "025",
@@ -465,7 +465,7 @@
    "english": "I'm fine. / That's OK. / No, thank you.",
    "note": "When a shop offers you something, it means \"no, thank you\".",
    "use": "say",
-   "audio": null
+   "audio": "audio/025.mp3"
   },
   {
    "id": "026",
@@ -476,7 +476,7 @@
    "english": "That's right.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/026.mp3"
   },
   {
    "id": "027",
@@ -487,7 +487,7 @@
    "english": "Yes, that's true. / Let me see.",
    "note": "Agrees with someone, or buys time to think.",
    "use": "say",
-   "audio": null
+   "audio": "audio/027.mp3"
   },
   {
    "id": "028",
@@ -498,7 +498,7 @@
    "english": "I see. / Is that so?",
    "note": "A falling tone means \"I see\". A rising tone asks a question.",
    "use": "say",
-   "audio": null
+   "audio": "audio/028.mp3"
   },
   {
    "id": "029",
@@ -509,7 +509,7 @@
    "english": "No, that's not right.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/029.mp3"
   },
   {
    "id": "030",
@@ -520,7 +520,7 @@
    "english": "Of course.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/030.mp3"
   },
   {
    "id": "031",
@@ -531,7 +531,7 @@
    "english": "Sounds good. / That's nice.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/031.mp3"
   },
   {
    "id": "032",
@@ -542,7 +542,7 @@
    "english": "I understand. / All right.",
    "note": "To a customer or boss, 承知しました (しょうちしました) is more formal.",
    "use": "say",
-   "audio": null
+   "audio": "audio/032.mp3"
   },
   {
    "id": "033",
@@ -553,7 +553,7 @@
    "english": "Not yet.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/033.mp3"
   },
   {
    "id": "034",
@@ -564,7 +564,7 @@
    "english": "Really?",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/034.mp3"
   },
   {
    "id": "035",
@@ -575,7 +575,7 @@
    "english": "Please wait a moment.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/035.mp3",
    "split": "ちょっと 待ってください"
   },
   {
@@ -587,7 +587,7 @@
    "english": "Oh, really?",
    "note": "For something you didn't know.",
    "use": "say",
-   "audio": null
+   "audio": "audio/159.mp3"
   },
   {
    "id": "160",
@@ -598,7 +598,7 @@
    "english": "Ah, I see.",
    "note": "Can sound condescending to a boss or customer.",
    "use": "say",
-   "audio": null
+   "audio": "audio/160.mp3"
   },
   {
    "id": "161",
@@ -609,7 +609,7 @@
    "english": "I think so too.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/161.mp3",
    "split": "私も そう 思います"
   },
   {
@@ -621,7 +621,7 @@
    "english": "That's impressive.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/162.mp3"
   },
   {
    "id": "163",
@@ -632,7 +632,7 @@
    "english": "I'm glad to hear that.",
    "note": "For someone else's good news.",
    "use": "say",
-   "audio": null
+   "audio": "audio/163.mp3"
   },
   {
    "id": "164",
@@ -643,7 +643,7 @@
    "english": "That sounds tough.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/164.mp3",
    "split": "それは 大変ですね"
   },
   {
@@ -655,7 +655,7 @@
    "english": "That's a shame.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/165.mp3",
    "split": "それは 残念ですね"
   },
   {
@@ -667,7 +667,7 @@
    "english": "I don't understand. / I don't know.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/036.mp3"
   },
   {
    "id": "037",
@@ -678,7 +678,7 @@
    "english": "Once more, please.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/037.mp3",
    "split": "もう 一度 お願いします"
   },
   {
@@ -690,7 +690,7 @@
    "english": "A little more slowly, please.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/038.mp3",
    "split": "もう 少し ゆっくり お願いします"
   },
   {
@@ -702,7 +702,7 @@
    "english": "I speak only a little Japanese.",
    "note": "When the topic is clear, just 少しだけ話せます.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/039.mp3",
    "split": "日本語は 少しだけ 話せます"
   },
   {
@@ -714,7 +714,7 @@
    "english": "I'm studying Japanese.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/040.mp3",
    "split": "日本語を 勉強しています"
   },
   {
@@ -726,7 +726,7 @@
    "english": "Is English OK?",
    "note": "Also: 英語で話してもいいですか (May I speak in English?).",
    "use": "say",
-   "audio": null,
+   "audio": "audio/041.mp3",
    "split": "英語でも いいですか"
   },
   {
@@ -738,7 +738,7 @@
    "english": "What is this?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/042.mp3",
    "split": "これは 何ですか"
   },
   {
@@ -750,7 +750,7 @@
    "english": "How do you read this?",
    "note": "Point at the kanji. More casual: これ、何て読みますか.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/043.mp3",
    "split": "これは 何と 読みますか"
   },
   {
@@ -762,7 +762,7 @@
    "english": "What does it mean?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/044.mp3",
    "split": "どういう 意味ですか"
   },
   {
@@ -774,7 +774,7 @@
    "english": "How do you say it in Japanese?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/045.mp3",
    "split": "日本語で 何と 言いますか"
   },
   {
@@ -786,7 +786,7 @@
    "english": "Could you write it down?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/046.mp3",
    "split": "書いて もらえますか"
   },
   {
@@ -798,7 +798,7 @@
    "english": "Can I ask you something?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/166.mp3",
    "split": "ちょっと 聞いても いいですか"
   },
   {
@@ -810,7 +810,7 @@
    "english": "In Japanese, please.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/167.mp3",
    "split": "日本語で お願いします"
   },
   {
@@ -822,7 +822,7 @@
    "english": "I can't hear you very well.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/168.mp3",
    "split": "よく 聞こえません"
   },
   {
@@ -834,7 +834,7 @@
    "english": "I didn't understand the last part.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/169.mp3",
    "split": "最後の ところが 分かりませんでした"
   },
   {
@@ -846,7 +846,7 @@
    "english": "Please write it in hiragana.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/170.mp3",
    "split": "ひらがなで 書いてください"
   },
   {
@@ -858,7 +858,7 @@
    "english": "Have I got this right?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/171.mp3",
    "split": "これで 合っていますか"
   },
   {
@@ -870,7 +870,7 @@
    "english": "Nice to meet you.",
    "note": "Only the first time you meet. Say it first, then your name. Also written 初めまして.",
    "use": "say",
-   "audio": null
+   "audio": "audio/047.mp3"
   },
   {
    "id": "048",
@@ -881,7 +881,7 @@
    "english": "I'm Gerhard.",
    "note": "Never add さん to your own name.",
    "use": "say",
-   "audio": null
+   "audio": "audio/048.mp3"
   },
   {
    "id": "049",
@@ -892,7 +892,7 @@
    "english": "I look forward to getting to know you. / Thank you in advance.",
    "note": "Ends an introduction, and also follows a request.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/049.mp3",
    "split": "よろしく お願いします"
   },
   {
@@ -904,7 +904,7 @@
    "english": "May I ask your name?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/050.mp3",
    "split": "お名前を 伺っても いいですか"
   },
   {
@@ -916,7 +916,7 @@
    "english": "Where are you from?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/051.mp3",
    "split": "ご出身は どちらですか"
   },
   {
@@ -928,7 +928,7 @@
    "english": "I'm from Austria.",
    "note": "Also: オーストリア出身です (しゅっしんです). People may hear オーストラリア (Australia), so say it slowly.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/052.mp3",
    "split": "オーストリアから 来ました"
   },
   {
@@ -940,7 +940,7 @@
    "english": "I live in Tokyo.",
    "note": "For Japan, 日本に (にほんに).",
    "use": "say",
-   "audio": null,
+   "audio": "audio/053.mp3",
    "split": "東京に 住んでいます"
   },
   {
@@ -952,7 +952,7 @@
    "english": "Have you been in Japan long?",
    "note": null,
    "use": "hear",
-   "audio": null,
+   "audio": "audio/054.mp3",
    "split": "日本は 長いですか"
   },
   {
@@ -964,7 +964,7 @@
    "english": "Where do you live?",
    "note": "Polite. People usually answer with a town or station.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/055.mp3",
    "split": "どちらに お住まいですか"
   },
   {
@@ -976,7 +976,7 @@
    "english": "What do you do for work?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/056.mp3",
    "split": "お仕事は 何を されていますか"
   },
   {
@@ -988,7 +988,7 @@
    "english": "I like Japanese food.",
    "note": "Swap in anything you like before が.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/057.mp3",
    "split": "和食が 好きです"
   },
   {
@@ -1000,7 +1000,7 @@
    "english": "Nice weather, isn't it?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/058.mp3",
    "split": "いい 天気ですね"
   },
   {
@@ -1012,7 +1012,7 @@
    "english": "It's hot today, isn't it?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/059.mp3",
    "split": "今日は 暑いですね"
   },
   {
@@ -1024,7 +1024,7 @@
    "english": "It's cold today, isn't it?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/060.mp3",
    "split": "今日は 寒いですね"
   },
   {
@@ -1036,7 +1036,7 @@
    "english": "It was fun.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/061.mp3"
   },
   {
    "id": "062",
@@ -1047,7 +1047,7 @@
    "english": "Congratulations.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/062.mp3"
   },
   {
    "id": "172",
@@ -1058,7 +1058,7 @@
    "english": "And your name?",
    "note": "Short and casual, with a rising tone. お名前を伺ってもいいですか is more polite.",
    "use": "say",
-   "audio": null
+   "audio": "audio/172.mp3"
   },
   {
    "id": "173",
@@ -1069,7 +1069,7 @@
    "english": "It's turned cold, hasn't it?",
    "note": "For hot weather, 暑くなりましたね (あつく).",
    "use": "say",
-   "audio": null,
+   "audio": "audio/173.mp3",
    "split": "寒く なりましたね"
   },
   {
@@ -1081,7 +1081,7 @@
    "english": "How's it going lately?",
    "note": "For people you know.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/174.mp3",
    "split": "最近 どうですか"
   },
   {
@@ -1093,7 +1093,7 @@
    "english": "What did you do over the weekend?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/175.mp3",
    "split": "週末は 何を しましたか"
   },
   {
@@ -1105,7 +1105,7 @@
    "english": "I'm off. / See you later.",
    "note": "Said when you leave home.",
    "use": "say",
-   "audio": null
+   "audio": "audio/063.mp3"
   },
   {
    "id": "064",
@@ -1116,7 +1116,7 @@
    "english": "Have a good day. / See you later.",
    "note": "Said to the person leaving home.",
    "use": "say",
-   "audio": null
+   "audio": "audio/064.mp3"
   },
   {
    "id": "065",
@@ -1127,7 +1127,7 @@
    "english": "I'm home.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/065.mp3"
   },
   {
    "id": "066",
@@ -1138,7 +1138,7 @@
    "english": "Welcome home.",
    "note": "The reply to ただいま. Casual: おかえり.",
    "use": "say",
-   "audio": null
+   "audio": "audio/066.mp3"
   },
   {
    "id": "067",
@@ -1149,7 +1149,7 @@
    "english": "Thank you for having me. (arriving)",
    "note": "Said as you step into someone's home.",
    "use": "say",
-   "audio": null
+   "audio": "audio/067.mp3"
   },
   {
    "id": "068",
@@ -1160,7 +1160,7 @@
    "english": "Please come in.",
    "note": "Said by the host at the door. For a room or an office: どうぞ入ってください (はいってください).",
    "use": "say",
-   "audio": null,
+   "audio": "audio/068.mp3",
    "split": "どうぞ、 お上がりください"
   },
   {
@@ -1172,7 +1172,7 @@
    "english": "I'm hungry.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/069.mp3",
    "split": "お腹が すきました"
   },
   {
@@ -1184,7 +1184,7 @@
    "english": "I'm tired.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/070.mp3"
   },
   {
    "id": "071",
@@ -1195,7 +1195,7 @@
    "english": "Shall I help you?",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/071.mp3"
   },
   {
    "id": "072",
@@ -1206,7 +1206,7 @@
    "english": "When is garbage day?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/072.mp3",
    "split": "ゴミの 日は いつですか"
   },
   {
@@ -1218,7 +1218,7 @@
    "english": "The air conditioner is broken.",
    "note": "Swap in another appliance before が.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/073.mp3",
    "split": "エアコンが 壊れました"
   },
   {
@@ -1230,7 +1230,7 @@
    "english": "Would you like some tea?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/176.mp3",
    "split": "お茶は いかがですか"
   },
   {
@@ -1242,7 +1242,7 @@
    "english": "Thank you for having me. (leaving)",
    "note": "Said as you leave someone's home.",
    "use": "say",
-   "audio": null
+   "audio": "audio/177.mp3"
   },
   {
    "id": "074",
@@ -1253,7 +1253,7 @@
    "english": "Welcome.",
    "note": "No reply is needed.",
    "use": "hear",
-   "audio": null
+   "audio": "audio/074.mp3"
   },
   {
    "id": "075",
@@ -1264,7 +1264,7 @@
    "english": "Would you like a bag?",
    "note": null,
    "use": "hear",
-   "audio": null,
+   "audio": "audio/075.mp3",
    "split": "袋は ご利用ですか"
   },
   {
@@ -1276,7 +1276,7 @@
    "english": "A bag, please.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/076.mp3",
    "split": "袋を ください"
   },
   {
@@ -1288,7 +1288,7 @@
    "english": "I don't need a bag.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/077.mp3",
    "split": "袋は いりません"
   },
   {
@@ -1300,7 +1300,7 @@
    "english": "Shall I heat up your bento?",
    "note": null,
    "use": "hear",
-   "audio": null,
+   "audio": "audio/078.mp3",
    "split": "お弁当は 温めますか"
   },
   {
@@ -1312,7 +1312,7 @@
    "english": "Please heat it up.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/079.mp3"
   },
   {
    "id": "080",
@@ -1323,7 +1323,7 @@
    "english": "Do you have a point card?",
    "note": null,
    "use": "hear",
-   "audio": null,
+   "audio": "audio/080.mp3",
    "split": "ポイントカードは お持ちですか"
   },
   {
@@ -1335,7 +1335,7 @@
    "english": "I don't have one.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/081.mp3"
   },
   {
    "id": "082",
@@ -1346,7 +1346,7 @@
    "english": "Can I use a card?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/082.mp3",
    "split": "カードは 使えますか"
   },
   {
@@ -1358,7 +1358,7 @@
    "english": "By card, please.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/083.mp3",
    "split": "カードで お願いします"
   },
   {
@@ -1370,7 +1370,7 @@
    "english": "The receipt, please.",
    "note": "The ordinary printed receipt.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/084.mp3",
    "split": "レシートを ください"
   },
   {
@@ -1382,7 +1382,7 @@
    "english": "Where is the milk?",
    "note": "Swap in whatever you're looking for.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/085.mp3",
    "split": "牛乳は どこですか"
   },
   {
@@ -1394,7 +1394,7 @@
    "english": "This one too, please.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/178.mp3",
    "split": "これも お願いします"
   },
   {
@@ -1406,7 +1406,7 @@
    "english": "I'll pay in cash.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/179.mp3",
    "split": "現金で お願いします"
   },
   {
@@ -1418,7 +1418,7 @@
    "english": "This one, please.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/086.mp3",
    "split": "これを ください"
   },
   {
@@ -1430,7 +1430,7 @@
    "english": "How much is it?",
    "note": "To point at one thing, これはいくらですか.",
    "use": "say",
-   "audio": null
+   "audio": "audio/087.mp3"
   },
   {
    "id": "088",
@@ -1441,7 +1441,7 @@
    "english": "I'm just looking.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/088.mp3"
   },
   {
    "id": "089",
@@ -1452,7 +1452,7 @@
    "english": "May I try it on?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/089.mp3",
    "split": "試着しても いいですか"
   },
   {
@@ -1464,7 +1464,7 @@
    "english": "Do you have a slightly bigger one?",
    "note": "For smaller, 小さいの (ちいさいの).",
    "use": "say",
-   "audio": null,
+   "audio": "audio/090.mp3",
    "split": "もう 少し 大きいのは ありますか"
   },
   {
@@ -1476,7 +1476,7 @@
    "english": "Do you have other colors?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/091.mp3",
    "split": "ほかの 色は ありますか"
   },
   {
@@ -1488,7 +1488,7 @@
    "english": "I'll think about it.",
    "note": "A polite way to leave without buying.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/092.mp3",
    "split": "ちょっと 考えます"
   },
   {
@@ -1500,7 +1500,7 @@
    "english": "I'll take this one.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/093.mp3",
    "split": "これに します"
   },
   {
@@ -1512,7 +1512,7 @@
    "english": "Do you have this?",
    "note": "Said while showing a photo or a note.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/180.mp3",
    "split": "これ、 ありますか"
   },
   {
@@ -1524,7 +1524,7 @@
    "english": "What time are you open until?",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/181.mp3"
   },
   {
    "id": "182",
@@ -1535,7 +1535,7 @@
    "english": "Could you deliver it?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/182.mp3",
    "split": "配達して もらえますか"
   },
   {
@@ -1547,7 +1547,7 @@
    "english": "A formal receipt, please.",
    "note": "The one for expenses. They may ask what name to put on it.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/183.mp3",
    "split": "領収書を お願いします"
   },
   {
@@ -1559,7 +1559,7 @@
    "english": "I'd like to make a reservation.",
    "note": "A little more conversational: 予約をしたいんですが.",
    "use": "say",
-   "audio": null
+   "audio": "audio/094.mp3"
   },
   {
    "id": "095",
@@ -1570,7 +1570,7 @@
    "english": "I have a reservation.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/095.mp3"
   },
   {
    "id": "096",
@@ -1581,7 +1581,7 @@
    "english": "How many people?",
    "note": null,
    "use": "hear",
-   "audio": null
+   "audio": "audio/096.mp3"
   },
   {
    "id": "097",
@@ -1592,7 +1592,7 @@
    "english": "Two people.",
    "note": "One is 一人 (ひとり), three is 三人 (さんにん), four is 四人 (よにん).",
    "use": "say",
-   "audio": null
+   "audio": "audio/097.mp3"
   },
   {
    "id": "098",
@@ -1603,7 +1603,7 @@
    "english": "Do you have a table free?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/098.mp3",
    "split": "席は 空いていますか"
   },
   {
@@ -1615,7 +1615,7 @@
    "english": "Do you have an English menu?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/099.mp3",
    "split": "英語の メニューは ありますか"
   },
   {
@@ -1627,7 +1627,7 @@
    "english": "What do you recommend?",
    "note": "For today's recommendation, start with 今日の (きょうの).",
    "use": "say",
-   "audio": null,
+   "audio": "audio/100.mp3",
    "split": "おすすめは 何ですか"
   },
   {
@@ -1639,7 +1639,7 @@
    "english": "I'd like to order, please.",
    "note": "Also: 注文してもいいですか (May I order?).",
    "use": "say",
-   "audio": null,
+   "audio": "audio/101.mp3",
    "split": "注文を お願いします"
   },
   {
@@ -1651,7 +1651,7 @@
    "english": "Two draft beers, please.",
    "note": "One is 一つ (ひとつ), three is 三つ (みっつ).",
    "use": "say",
-   "audio": null,
+   "audio": "audio/102.mp3",
    "split": "生ビールを 二つ ください"
   },
   {
@@ -1663,7 +1663,7 @@
    "english": "Water, please.",
    "note": "A little softer: お水をお願いします.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/103.mp3",
    "split": "お水を ください"
   },
   {
@@ -1675,7 +1675,7 @@
    "english": "I'll have the same, please.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/104.mp3",
    "split": "同じものを ください"
   },
   {
@@ -1687,7 +1687,7 @@
    "english": "I have an allergy.",
    "note": "Name the food first: 卵アレルギー (たまごアレルギー) is an egg allergy.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/105.mp3",
    "split": "アレルギーが あります"
   },
   {
@@ -1699,7 +1699,7 @@
    "english": "I'm not good with spicy food.",
    "note": "苦手 is a polite way to say you don't like or can't handle something.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/106.mp3",
    "split": "辛いものは 苦手です"
   },
   {
@@ -1711,7 +1711,7 @@
    "english": "Thank you for this food.",
    "note": "Said just before you start eating.",
    "use": "say",
-   "audio": null
+   "audio": "audio/107.mp3"
   },
   {
    "id": "108",
@@ -1722,7 +1722,7 @@
    "english": "Cheers!",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/108.mp3"
   },
   {
    "id": "109",
@@ -1733,7 +1733,7 @@
    "english": "It's delicious.",
    "note": "For \"very\", start with とても.",
    "use": "say",
-   "audio": null
+   "audio": "audio/109.mp3"
   },
   {
    "id": "110",
@@ -1744,7 +1744,7 @@
    "english": "The bill, please.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/110.mp3",
    "split": "お会計を お願いします"
   },
   {
@@ -1756,7 +1756,7 @@
    "english": "Can we pay separately?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/111.mp3",
    "split": "別々に 払えますか"
   },
   {
@@ -1768,7 +1768,7 @@
    "english": "Thank you for the meal.",
    "note": "After eating, and to the staff as you leave.",
    "use": "say",
-   "audio": null
+   "audio": "audio/112.mp3"
   },
   {
    "id": "113",
@@ -1779,7 +1779,7 @@
    "english": "Is that for here?",
    "note": null,
    "use": "hear",
-   "audio": null,
+   "audio": "audio/113.mp3",
    "split": "店内で お召し上がりですか"
   },
   {
@@ -1791,7 +1791,7 @@
    "english": "To go, please.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/114.mp3",
    "split": "持ち帰りで お願いします"
   },
   {
@@ -1803,7 +1803,7 @@
    "english": "Do you have any availability tonight?",
    "note": "To a friend, it asks if they're free tonight.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/184.mp3",
    "split": "今夜、 空いていますか"
   },
   {
@@ -1815,7 +1815,7 @@
    "english": "I'm Huber. I have a reservation for seven o'clock.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/185.mp3",
    "split": "七時に 予約した フーバーです"
   },
   {
@@ -1827,7 +1827,7 @@
    "english": "Could we sit at the counter?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/186.mp3",
    "split": "カウンターに 座れますか"
   },
   {
@@ -1839,7 +1839,7 @@
    "english": "I'll leave the choice to you.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/187.mp3",
    "split": "おまかせで お願いします"
   },
   {
@@ -1851,7 +1851,7 @@
    "english": "What kind of fish is this?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/188.mp3",
    "split": "これは 何の 魚ですか"
   },
   {
@@ -1863,7 +1863,7 @@
    "english": "How do I eat this?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/189.mp3",
    "split": "どうやって 食べるんですか"
   },
   {
@@ -1875,7 +1875,7 @@
    "english": "One more of the same, please.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/190.mp3",
    "split": "同じものを もう 一つ お願いします"
   },
   {
@@ -1887,7 +1887,7 @@
    "english": "Where is the restroom?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/115.mp3",
    "split": "トイレは どこですか"
   },
   {
@@ -1899,7 +1899,7 @@
    "english": "Where is the station?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/116.mp3",
    "split": "駅は どこですか"
   },
   {
@@ -1911,7 +1911,7 @@
    "english": "Does this train go to Shinjuku?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/117.mp3",
    "split": "この 電車は 新宿に 行きますか"
   },
   {
@@ -1923,7 +1923,7 @@
    "english": "What time is the next train?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/118.mp3",
    "split": "次の 電車は 何時ですか"
   },
   {
@@ -1935,7 +1935,7 @@
    "english": "Excuse me, I'm getting off.",
    "note": "For getting out of a crowded train or bus.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/119.mp3",
    "split": "すみません、 降ります"
   },
   {
@@ -1947,7 +1947,7 @@
    "english": "May I sit here?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/120.mp3",
    "split": "ここに 座っても いいですか"
   },
   {
@@ -1959,7 +1959,7 @@
    "english": "To Tokyo Station, please.",
    "note": "To a taxi driver.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/121.mp3",
    "split": "東京駅まで お願いします"
   },
   {
@@ -1971,7 +1971,7 @@
    "english": "Please turn right at the next corner.",
    "note": "Left is 左 (ひだり).",
    "use": "say",
-   "audio": null,
+   "audio": "audio/122.mp3",
    "split": "次の 角を 右に 曲がってください"
   },
   {
@@ -1983,7 +1983,7 @@
    "english": "Please go straight.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/123.mp3",
    "split": "まっすぐ 行ってください"
   },
   {
@@ -1995,7 +1995,7 @@
    "english": "Please stop here.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/124.mp3",
    "split": "ここで 止めてください"
   },
   {
@@ -2007,7 +2007,7 @@
    "english": "How long does it take?",
    "note": "Can also ask how much something costs.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/125.mp3",
    "split": "どのくらい かかりますか"
   },
   {
@@ -2019,7 +2019,7 @@
    "english": "I'm lost.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/126.mp3",
    "split": "道に 迷いました"
   },
   {
@@ -2031,7 +2031,7 @@
    "english": "Can I walk there from here?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/191.mp3",
    "split": "ここから 歩けますか"
   },
   {
@@ -2043,7 +2043,7 @@
    "english": "Am I going the right way?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/192.mp3",
    "split": "この 道で 合っていますか"
   },
   {
@@ -2055,7 +2055,7 @@
    "english": "Which exit is closest?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/193.mp3",
    "split": "どの 出口が 近いですか"
   },
   {
@@ -2067,7 +2067,7 @@
    "english": "Which platform is it?",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/194.mp3"
   },
   {
    "id": "195",
@@ -2078,7 +2078,7 @@
    "english": "Where do I change trains?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/195.mp3",
    "split": "どこで 乗り換えますか"
   },
   {
@@ -2090,7 +2090,7 @@
    "english": "Is Iidabashi the next stop?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/196.mp3",
    "split": "次は 飯田橋ですか"
   },
   {
@@ -2102,7 +2102,7 @@
    "english": "Could you call me a taxi?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/197.mp3",
    "split": "タクシーを 呼んで もらえますか"
   },
   {
@@ -2114,7 +2114,7 @@
    "english": "Please take me here.",
    "note": "To a taxi driver, showing a map or an address.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/198.mp3",
    "split": "ここまで お願いします"
   },
   {
@@ -2126,7 +2126,7 @@
    "english": "What time is it now?",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/127.mp3"
   },
   {
    "id": "128",
@@ -2137,7 +2137,7 @@
    "english": "Are you free tomorrow?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/128.mp3",
    "split": "明日は 空いていますか"
   },
   {
@@ -2149,7 +2149,7 @@
    "english": "What time shall we meet?",
    "note": "For settling any other time: 何時にしましょうか.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/129.mp3",
    "split": "何時に 会いましょうか"
   },
   {
@@ -2161,7 +2161,7 @@
    "english": "Let's go.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/130.mp3"
   },
   {
    "id": "131",
@@ -2172,7 +2172,7 @@
    "english": "I'll be right there.",
    "note": "Also: 今、行きます (I'm coming).",
    "use": "say",
-   "audio": null,
+   "audio": "audio/131.mp3",
    "split": "すぐ 行きます"
   },
   {
@@ -2184,7 +2184,7 @@
    "english": "That day doesn't really work for me.",
    "note": "Trailing off after ちょっと is the normal way to say no.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/132.mp3",
    "split": "その 日は ちょっと"
   },
   {
@@ -2196,7 +2196,7 @@
    "english": "I'm looking forward to it.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/133.mp3",
    "split": "楽しみに しています"
   },
   {
@@ -2208,7 +2208,7 @@
    "english": "When works for you?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/199.mp3",
    "split": "いつが いいですか"
   },
   {
@@ -2220,7 +2220,7 @@
    "english": "Where shall we meet?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/200.mp3",
    "split": "どこで 会いましょうか"
   },
   {
@@ -2232,7 +2232,7 @@
    "english": "Let's meet in front of the station.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/201.mp3",
    "split": "駅の 前で 会いましょう"
   },
   {
@@ -2244,7 +2244,7 @@
    "english": "Would you like to go for a meal together?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/202.mp3",
    "split": "一緒に ご飯に 行きませんか"
   },
   {
@@ -2256,7 +2256,7 @@
    "english": "Yes, please. I'd love that.",
    "note": "For accepting an offer. For an invitation, ぜひ行きたいです (いきたいです) fits better.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/203.mp3",
    "split": "ぜひ お願いします"
   },
   {
@@ -2268,7 +2268,7 @@
    "english": "Could we do another day?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/204.mp3",
    "split": "別の 日でも いいですか"
   },
   {
@@ -2280,7 +2280,7 @@
    "english": "I'm on my way.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/205.mp3",
    "split": "今、 向かっています"
   },
   {
@@ -2292,7 +2292,7 @@
    "english": "I'll be about ten minutes late.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/206.mp3",
    "split": "10分ほど 遅れます"
   },
   {
@@ -2304,7 +2304,7 @@
    "english": "I'm here.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/207.mp3"
   },
   {
    "id": "208",
@@ -2315,7 +2315,7 @@
    "english": "I'll be in touch later.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/208.mp3",
    "split": "後で 連絡します"
   },
   {
@@ -2327,7 +2327,7 @@
    "english": "Hello? (on the phone)",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/134.mp3"
   },
   {
    "id": "135",
@@ -2338,7 +2338,7 @@
    "english": "I'll call back later.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/135.mp3",
    "split": "後で かけ直します"
   },
   {
@@ -2350,7 +2350,7 @@
    "english": "I'd like to change my reservation. / I'd like to change my appointment.",
    "note": "Works for restaurants, doctors and hairdressers.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/136.mp3",
    "split": "予約を 変更したいのですが"
   },
   {
@@ -2362,7 +2362,7 @@
    "english": "I'd like to send this package.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/137.mp3",
    "split": "この 荷物を 送りたいのですが"
   },
   {
@@ -2374,7 +2374,7 @@
    "english": "Please redeliver my package.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/138.mp3",
    "split": "再配達を お願いします"
   },
   {
@@ -2386,7 +2386,7 @@
    "english": "Please sign here.",
    "note": null,
    "use": "hear",
-   "audio": null,
+   "audio": "audio/139.mp3",
    "split": "ここに サインを お願いします"
   },
   {
@@ -2398,7 +2398,7 @@
    "english": "Is now a good time?",
    "note": "Good at the start of a phone call.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/209.mp3",
    "split": "今、 大丈夫ですか"
   },
   {
@@ -2410,7 +2410,7 @@
    "english": "I'll call again.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/210.mp3",
    "split": "また 電話します"
   },
   {
@@ -2422,7 +2422,7 @@
    "english": "Please leave it outside the front door.",
    "note": "To a delivery driver.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/211.mp3",
    "split": "玄関の 前に 置いてください"
   },
   {
@@ -2434,7 +2434,7 @@
    "english": "Are you all right?",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/140.mp3"
   },
   {
    "id": "141",
@@ -2445,7 +2445,7 @@
    "english": "I have a headache.",
    "note": "Stomach is お腹 (おなか), throat is 喉 (のど).",
    "use": "say",
-   "audio": null,
+   "audio": "audio/141.mp3",
    "split": "頭が 痛いです"
   },
   {
@@ -2457,7 +2457,7 @@
    "english": "I have a fever.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/142.mp3",
    "split": "熱が あります"
   },
   {
@@ -2469,7 +2469,7 @@
    "english": "I feel sick. (nauseous)",
    "note": "Can also mean you feel offended, so point to your stomach if it's unclear.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/143.mp3",
    "split": "気分が 悪いです"
   },
   {
@@ -2481,7 +2481,7 @@
    "english": "I want to go to a doctor.",
    "note": "病院 is used for clinics as well as hospitals.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/144.mp3",
    "split": "病院に 行きたいです"
   },
   {
@@ -2493,7 +2493,7 @@
    "english": "When should I take this medicine?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/145.mp3",
    "split": "この 薬は いつ 飲めば いいですか"
   },
   {
@@ -2505,7 +2505,7 @@
    "english": "Get well soon.",
    "note": null,
    "use": "say",
-   "audio": null
+   "audio": "audio/146.mp3"
   },
   {
    "id": "147",
@@ -2516,7 +2516,7 @@
    "english": "I've lost my wallet.",
    "note": "At a station or a police box (交番, こうばん).",
    "use": "say",
-   "audio": null,
+   "audio": "audio/147.mp3",
    "split": "財布を なくしました"
   },
   {
@@ -2528,7 +2528,7 @@
    "english": "Please help me.",
    "note": "For danger. Shouted, it's 助けて！",
    "use": "say",
-   "audio": null
+   "audio": "audio/148.mp3"
   },
   {
    "id": "149",
@@ -2539,7 +2539,7 @@
    "english": "Please call an ambulance.",
    "note": "The number is 119.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/149.mp3",
    "split": "救急車を 呼んでください"
   },
   {
@@ -2551,7 +2551,7 @@
    "english": "Please call the police.",
    "note": "The number is 110.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/150.mp3",
    "split": "警察を 呼んでください"
   },
   {
@@ -2563,7 +2563,7 @@
    "english": "I feel unwell.",
    "note": "For feeling ill in general.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/212.mp3",
    "split": "具合が 悪いです"
   },
   {
@@ -2575,7 +2575,7 @@
    "english": "It hurts here.",
    "note": "Point to the place.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/213.mp3",
    "split": "ここが 痛いです"
   },
   {
@@ -2587,7 +2587,7 @@
    "english": "Could a doctor see me today?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/214.mp3",
    "split": "今日、 診て もらえますか"
   },
   {
@@ -2599,7 +2599,7 @@
    "english": "Is there a pharmacy nearby?",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/215.mp3",
    "split": "近くに 薬局は ありますか"
   },
   {
@@ -2611,7 +2611,7 @@
    "english": "Could you help me?",
    "note": "For everyday help, not emergencies.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/216.mp3",
    "split": "手伝って もらえますか"
   },
   {
@@ -2623,7 +2623,7 @@
    "english": "I left something behind.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/217.mp3",
    "split": "忘れ物を しました"
   },
   {
@@ -2635,7 +2635,7 @@
    "english": "The lock won't open.",
    "note": null,
    "use": "say",
-   "audio": null,
+   "audio": "audio/218.mp3",
    "split": "鍵が 開きません"
   },
   {
@@ -2647,7 +2647,7 @@
    "english": "This isn't working.",
    "note": "For a machine or device.",
    "use": "say",
-   "audio": null,
+   "audio": "audio/219.mp3",
    "split": "これ、 動きません"
   }
  ]
