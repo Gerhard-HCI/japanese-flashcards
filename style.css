@@ -83,3 +83,8 @@ dialog table{width:calc(100% - 40px);margin-inline:20px;border-collapse:collapse
 @media(max-height:620px){.card{min-height:220px}.rates button{min-height:66px}}
 @media(max-width:400px){.rates{gap:6px}.rates span{font-size:12px}.seg button{padding-inline:10px}.lv{grid-template-columns:14px 7.6em minmax(0,1fr) 2em;gap:10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+a.mode{color:inherit;text-decoration:none}a.mode em{font-size:20px;top:24px}
+.pick{flex:1;max-width:420px}.pick button{flex:1;font-size:22px;padding:6px 4px;font-weight:600}
+.box .forms{list-style:none;padding:0;gap:0 32px}.box .forms .sound{display:block}.forms button{display:grid;grid-template-columns:28px 76px minmax(0,1fr) 28px;align-items:center;gap:10px;width:100%;min-height:52px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:6px 8px}
+.forms button>span:first-child{color:var(--soft)}.forms b{font-size:22px;font-weight:600}.read{font-size:20px}.read{line-height:1.35}.read small{display:block;color:var(--soft);font-size:14px}.page>h1+p{margin-top:12px;max-width:44em}.page>.acts{margin:18px 0 8px}.odd .read>[lang]{color:var(--again);font-weight:700}@media(prefers-color-scheme:dark){.odd .read>[lang]{color:#ff9b8b}}.forms button.on .read *,.forms button.on>span{color:#fff}
+@media(min-width:760px){.box .forms{grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(6,auto)}}

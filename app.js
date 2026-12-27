@@ -5,7 +5,7 @@
   const main = $("#main"), sheet = $("#sheet"), toastEl = $("#toast"), noticeEl = $("#notice");
   const plural = (n, one, many) => n + " " + (n === 1 ? one : many || one + "s");
 
-  let phrases = [], byId = {}, groups = [], session = null, script = "", ticking = 0, toastTimer = 0;
+  let phrases = [], byId = {}, groups = [], counters = [], session = null, script = "", ticking = 0, toastTimer = 0;
 
   /* ---- settings and records ---- */
   const DEFAULTS = { perDay: 10, kana: true, auto: true, listen: true, dir: "s" };
@@ -113,6 +113,7 @@
   ${mode("listen", "Listening practice", "Hear Japanese, recall the English", "")}
   ${mode("speak", "Speaking practice", "See English, say the Japanese", "")}
   ${mode("random", "Random practice", "All " + phrases.length + " phrases, shuffled", "")}
+  ${counters.length ? `<a class="mode" href="#counters"><b>Counters</b><span>How to count things and people</span><em lang="ja">つ人本</em></a>` : ""}
   ${mode("fav", "Favourites", favs ? "The phrases you starred" : "Star a phrase to add it here", favs || "", !favs)}
 </div></section>
 <section class="wrap" aria-labelledby="h-cat"><div class="row"><h2 id="h-cat">By category</h2></div>
@@ -134,6 +135,7 @@
     if (mode === "speak") return shuffle(phrases.filter((p) => skills(p).includes("s")).map((p) => ({ id: p.id, sk: "s" })));
     if (mode === "random") return shuffle(forDir(phrases.slice(), dir));
     if (mode === "fav") return shuffle(forDir(phrases.filter((p) => isFav(p.id)), dir));
+    if (mode === "few") return forDir(unstarted().filter((p) => p.situation === cat).slice(0, 5), "s");
     if (mode === "cat") return forDir(phrases.filter((p) => p.situation === cat), dir);
     return [];
   }
@@ -141,7 +143,7 @@
     Store.refresh();
     const q = cards || deck(mode, cat);
     if (!q.length) { toast("Nothing to study there right now."); return; }
-    session = { name: mode === "cat" ? groups.find((g) => g.id === cat).name : NAMES[mode], mode, cat, queue: q, waiting: [], total: q.length, seen: 0, ok: 0, again: 0, undo: null, card: null, open: false };
+    session = { name: cat ? groups.find((g) => g.id === cat).name : NAMES[mode], mode, cat, queue: q, waiting: [], total: q.length, seen: 0, ok: 0, again: 0, undo: null, card: null, open: false };
     if (sheet.open) sheet.close();
     advance();
   }
@@ -222,6 +224,20 @@
     document.querySelectorAll(`.sound [data-act="${slow ? "slow" : "say"}"][data-id="${id}"]`).forEach((b) => b.classList.add("on"));
   }
 
+  /* ---- counters: how each number sounds ---- */
+  let counter = 0, slowly = "";
+  function countersPage() {
+    const c = counters[counter], own = phrases.filter((p) => p.situation === "counters"), left = own.filter((p) => !started(p)).length;
+    main.innerHTML = `<section class="wrap page"><h1>Counters</h1>
+<p>Japanese adds a small word to the number, and it depends on what you count. It goes after the thing: <span lang="ja">水を<b>一本</b>ください</span>, one bottle of water, please.</p>
+<div class="acts">${left ? `<button class="solid" data-act="study" data-mode="few" data-cat="counters">Learn ${left > 5 ? "the next 5 cards" : plural(left, "new card")}</button>` : ""}<button data-act="study" data-mode="cat" data-cat="counters">Practise all ${own.length} cards</button></div>
+<p class="small">${own.length - left} of ${own.length} cards started. After that they come back in your daily review.</p>
+<h2>How the numbers sound</h2><div class="row"><div class="seg pick" role="group" aria-label="Counter" lang="ja">${counters.map((x, i) => `<button data-act="counter" data-v="${i}" aria-pressed="${i === counter}">${x.counter}</button>`).join("")}</div>${seg("speed", slowly, [["", "Normal"], ["1", "Slow"]])}</div>
+<div class="box"><div><b>${esc(c.name)}</b><p>${esc(c.things)}</p></div><p>${esc(c.change)}</p>
+<ul class="forms">${c.forms.map((f) => `<li class="sound"><button data-act="${slowly ? "slow" : "say"}" data-id="${f.id}" ${f.odd ? 'class="odd"' : ""}><span>${f.n || "?"}</span><b lang="ja">${f.japanese}</b><span class="read"><span lang="ja">${f.hiragana}</span>${f.also ? `<small>or <span lang="ja">${f.also}</span></small>` : ""}</span><span aria-hidden="true">${slowly ? "🐢" : "🔊"}</span></button></li>`).join("")}</ul>
+<p class="small">Tap a line to hear it. ${c.forms.some((f) => f.odd) ? "The coloured ones are the special readings to remember. " : ""}The line with ? asks how many.</p></div></section>`;
+  }
+
   /* ---- phrases ---- */
   const filter = { q: "", cat: "", l: "" };
   function list() {
@@ -291,7 +307,7 @@ ${on ? `<div class="acts"><button data-act="syncnow">Sync now</button><button da
   }
 
   /* ---- moving around ---- */
-  const pages = { home, phrases: phrasesPage, settings: settingsPage };
+  const pages = { home, phrases: phrasesPage, settings: settingsPage, counters: countersPage };
   const page = () => { const h = location.hash.slice(1); return pages[h] ? h : "home"; };
   function route(keep) {
     clearInterval(ticking); document.body.classList.remove("studying");
@@ -357,6 +373,7 @@ ${on ? `<div class="acts"><button data-act="syncnow">Sync now</button><button da
     say: (b) => play(b.dataset.id), slow: (b) => play(b.dataset.id, true),
     fav(b) { toggleFav(b.dataset.id); const v = isFav(b.dataset.id); document.querySelectorAll(`.star[data-id="${b.dataset.id}"]`).forEach((x) => { x.textContent = v ? "★" : "☆"; x.setAttribute("aria-pressed", v); }); },
     scope(b) { scope = b.dataset.v; home(); }, dir(b) { setSetting("dir", b.dataset.v); },
+    counter(b) { counter = +b.dataset.v; countersPage(); $(`[data-act=counter][data-v="${counter}"]`).focus(); }, speed(b) { slowly = b.dataset.v; countersPage(); $(`[data-act=speed][data-v="${slowly}"]`).focus(); },
     show(b) { filter.l = b.dataset.l; filter.q = filter.cat = ""; },
     detail: (b) => detail(b.dataset.id), close: () => sheet.close(),
     reset: (b) => ask("Reset this phrase?", "Its speaking and listening history goes back to the start, on every synced device.", "Reset", "doreset", b.dataset.id),
@@ -402,9 +419,10 @@ ${on ? `<div class="acts"><button data-act="syncnow">Sync now</button><button da
   let shown = SRS.dayKey(Date.now());
   document.addEventListener("visibilitychange", () => { const d = SRS.dayKey(Date.now()); if (!document.hidden && !session && d !== shown && page() === "home") { shown = d; home(); } });
 
-  fetch("phrases.json?v=8").then((r) => { if (!r.ok) throw 0; return r.json(); }).then((d) => {
+  fetch("phrases.json?v=9").then((r) => { if (!r.ok) throw 0; return r.json(); }).then((d) => {
     phrases = d.phrases; groups = d.situations.filter((g) => phrases.some((p) => p.situation === g.id));
-    phrases.forEach((p) => { byId[p.id] = p; });
+    counters = d.counters || [];
+    phrases.concat(...counters.map((c) => c.forms)).forEach((p) => { byId[p.id] = p; });
     offerSync(); arrive(); route(); Store.start(); moveToSecure();
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   }).catch(() => { main.innerHTML = '<p class="wrap page">The phrases didn\'t load. Check your connection and reload the page.</p>'; });

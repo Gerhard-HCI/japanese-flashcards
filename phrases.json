@@ -1,8 +1,8 @@
 {
  "title": "Everyday Japanese phrases",
- "version": 2,
+ "version": 3,
  "language": "ja-JP",
- "count": 219,
+ "count": 248,
  "fields": {
   "id": "Fixed number of the phrase; it never changes, so numbers are not in order within a situation",
   "japanese": "Normal written form, with kanji",
@@ -11,7 +11,8 @@
   "note": "Usage note, or null",
   "use": "'say' = you say it, 'hear' = staff or others say it to you",
   "audio": "Path to the recording; the slow one has the same name with an s before .mp3",
-  "split": "The written form with spaces where a line may break; only used for wrapping"
+  "split": "The written form with spaces where a line may break; only used for wrapping",
+  "counters": "The table on the Counters page: number (0 is \"how many\"), written form, reading, whether the reading is irregular, another reading you may hear, and the recording"
  },
  "situations": [
   {
@@ -91,6 +92,12 @@
    "name": "Health, problems and emergencies",
    "name_ja": "体調・トラブル・緊急時",
    "count": 19
+  },
+  {
+   "id": "counters",
+   "name": "Counters",
+   "name_ja": "数え方",
+   "count": 29
   }
  ],
  "phrases": [
@@ -2649,6 +2656,906 @@
    "use": "say",
    "audio": "audio/219.mp3",
    "split": "これ、 動きません"
+  },
+  {
+   "id": "220",
+   "situation": "counters",
+   "japanese": "これを一つください",
+   "hiragana": "これを ひとつ ください",
+   "romaji": "Kore o hitotsu kudasai",
+   "english": "One of these, please.",
+   "note": "つ counts things in general, from one to nine. If you forget the right counter, つ is a safe choice.",
+   "use": "say",
+   "audio": "audio/220.mp3"
+  },
+  {
+   "id": "221",
+   "situation": "counters",
+   "japanese": "おにぎりを三つください",
+   "hiragana": "おにぎりを みっつ ください",
+   "romaji": "Onigiri o mittsu kudasai",
+   "english": "Three rice balls, please.",
+   "note": "三つ (みっつ), not さんつ: つ uses the old Japanese numbers.",
+   "use": "say",
+   "audio": "audio/221.mp3",
+   "split": "おにぎりを 三つ ください"
+  },
+  {
+   "id": "222",
+   "situation": "counters",
+   "japanese": "椅子が四つあります",
+   "hiragana": "いすが よっつ あります",
+   "romaji": "Isu ga yottsu arimasu",
+   "english": "There are four chairs.",
+   "note": "Listen for the difference between 三つ (みっつ) and 四つ (よっつ).",
+   "use": "say",
+   "audio": "audio/222.mp3",
+   "split": "椅子が 四つ あります"
+  },
+  {
+   "id": "223",
+   "situation": "counters",
+   "japanese": "みかんを五つください",
+   "hiragana": "みかんを いつつ ください",
+   "romaji": "Mikan o itsutsu kudasai",
+   "english": "Five mandarins, please.",
+   "note": "After five come 六つ (むっつ), 七つ (ななつ), 八つ (やっつ), 九つ (ここのつ) and 十 (とお).",
+   "use": "say",
+   "audio": "audio/223.mp3",
+   "split": "みかんを 五つ ください"
+  },
+  {
+   "id": "224",
+   "situation": "counters",
+   "japanese": "いくつ要りますか",
+   "hiragana": "いくつ いりますか",
+   "romaji": "Ikutsu irimasu ka",
+   "english": "How many do you need?",
+   "note": "For things in general. いくつですか on its own can also ask how old someone is.",
+   "use": "say",
+   "audio": "audio/224.mp3",
+   "split": "いくつ 要りますか"
+  },
+  {
+   "id": "225",
+   "situation": "counters",
+   "japanese": "一人です",
+   "hiragana": "ひとりです",
+   "romaji": "Hitori desu",
+   "english": "Just one person.",
+   "note": "人 counts people. One and two are special: 一人 (ひとり) and 二人 (ふたり). Handy at a restaurant door.",
+   "use": "say",
+   "audio": "audio/225.mp3"
+  },
+  {
+   "id": "226",
+   "situation": "counters",
+   "japanese": "三人で行きます",
+   "hiragana": "さんにんで いきます",
+   "romaji": "Sannin de ikimasu",
+   "english": "Three of us are going.",
+   "note": "From three people on, it is the number and にん.",
+   "use": "say",
+   "audio": "audio/226.mp3",
+   "split": "三人で 行きます"
+  },
+  {
+   "id": "227",
+   "situation": "counters",
+   "japanese": "四人で予約したいです",
+   "hiragana": "よにんで よやくしたいです",
+   "romaji": "Yonin de yoyaku shitai desu",
+   "english": "I'd like to book for four people.",
+   "note": "四人 is よにん, without the ん that other counters have (四枚 is よんまい).",
+   "use": "say",
+   "audio": "audio/227.mp3",
+   "split": "四人で 予約したいです"
+  },
+  {
+   "id": "228",
+   "situation": "counters",
+   "japanese": "何人いますか",
+   "hiragana": "なんにん いますか",
+   "romaji": "Nannin imasu ka",
+   "english": "How many people are there?",
+   "note": "Staff asking about your group say 何名様ですか (なんめいさま), which is more polite.",
+   "use": "say",
+   "audio": "audio/228.mp3",
+   "split": "何人 いますか"
+  },
+  {
+   "id": "229",
+   "situation": "counters",
+   "japanese": "一個いくらですか",
+   "hiragana": "いっこ いくらですか",
+   "romaji": "Ikko ikura desu ka",
+   "english": "How much for one?",
+   "note": "個 counts small, compact things: eggs, fruit, cakes, sweets. いち shortens to いっ.",
+   "use": "say",
+   "audio": "audio/229.mp3",
+   "split": "一個 いくらですか"
+  },
+  {
+   "id": "230",
+   "situation": "counters",
+   "japanese": "卵を六個ください",
+   "hiragana": "たまごを ろっこ ください",
+   "romaji": "Tamago o rokko kudasai",
+   "english": "Six eggs, please.",
+   "note": "ろく shortens to ろっ before 個: ろっこ.",
+   "use": "say",
+   "audio": "audio/230.mp3",
+   "split": "卵を 六個 ください"
+  },
+  {
+   "id": "231",
+   "situation": "counters",
+   "japanese": "たこ焼きを八個ください",
+   "hiragana": "たこやきを はっこ ください",
+   "romaji": "Takoyaki o hakko kudasai",
+   "english": "Eight takoyaki, please.",
+   "note": "はち shortens to はっ: はっこ. You may also hear はちこ.",
+   "use": "say",
+   "audio": "audio/231.mp3",
+   "split": "たこ焼きを 八個 ください"
+  },
+  {
+   "id": "232",
+   "situation": "counters",
+   "japanese": "十個でいくらですか",
+   "hiragana": "じゅっこで いくらですか",
+   "romaji": "Jukko de ikura desu ka",
+   "english": "How much for ten?",
+   "note": "For small things such as eggs or cakes. じゅう shortens to じゅっ. Some people say じっこ.",
+   "use": "say",
+   "audio": "audio/232.mp3",
+   "split": "十個で いくらですか"
+  },
+  {
+   "id": "233",
+   "situation": "counters",
+   "japanese": "何個入っていますか",
+   "hiragana": "なんこ はいっていますか",
+   "romaji": "Nanko haitte imasu ka",
+   "english": "How many are in it?",
+   "note": "For a box or pack of small things, such as cakes or eggs.",
+   "use": "say",
+   "audio": "audio/233.mp3",
+   "split": "何個 入っていますか"
+  },
+  {
+   "id": "234",
+   "situation": "counters",
+   "japanese": "切符を一枚ください",
+   "hiragana": "きっぷを いちまい ください",
+   "romaji": "Kippu o ichimai kudasai",
+   "english": "One ticket, please.",
+   "note": "枚 counts flat things: tickets, paper, plates, shirts. The numbers never change, so it is the easiest one.",
+   "use": "say",
+   "audio": "audio/234.mp3",
+   "split": "切符を 一枚 ください"
+  },
+  {
+   "id": "235",
+   "situation": "counters",
+   "japanese": "大人二枚お願いします",
+   "hiragana": "おとな にまい おねがいします",
+   "romaji": "Otona nimai onegaishimasu",
+   "english": "Two adults, please.",
+   "note": "At a ticket counter you count the tickets, not the people. A child is 子供 (こども).",
+   "use": "say",
+   "audio": "audio/235.mp3",
+   "split": "大人 二枚 お願いします"
+  },
+  {
+   "id": "236",
+   "situation": "counters",
+   "japanese": "お皿を四枚ください",
+   "hiragana": "おさらを よんまい ください",
+   "romaji": "Osara o yonmai kudasai",
+   "english": "Four plates, please.",
+   "note": "四 is よん here, and よ for people: 四人 (よにん).",
+   "use": "say",
+   "audio": "audio/236.mp3",
+   "split": "お皿を 四枚 ください"
+  },
+  {
+   "id": "237",
+   "situation": "counters",
+   "japanese": "チケットは何枚要りますか",
+   "hiragana": "ちけっとは なんまい いりますか",
+   "romaji": "Chiketto wa nanmai irimasu ka",
+   "english": "How many tickets do you need?",
+   "note": "何枚 (なんまい) asks how many, for anything flat.",
+   "use": "say",
+   "audio": "audio/237.mp3",
+   "split": "チケットは 何枚 要りますか"
+  },
+  {
+   "id": "238",
+   "situation": "counters",
+   "japanese": "水を一本ください",
+   "hiragana": "みずを いっぽん ください",
+   "romaji": "Mizu o ippon kudasai",
+   "english": "One bottle of water, please.",
+   "note": "本 counts long, thin things: bottles, umbrellas, pens, skewers. With one, ほん becomes ぽん.",
+   "use": "say",
+   "audio": "audio/238.mp3",
+   "split": "水を 一本 ください"
+  },
+  {
+   "id": "239",
+   "situation": "counters",
+   "japanese": "お茶を二本買いました",
+   "hiragana": "おちゃを にほん かいました",
+   "romaji": "Ocha o nihon kaimashita",
+   "english": "I bought two bottles of green tea.",
+   "note": "二本 (にほん) keeps its plain ほん. So do four, five, seven and nine.",
+   "use": "say",
+   "audio": "audio/239.mp3",
+   "split": "お茶を 二本 買いました"
+  },
+  {
+   "id": "240",
+   "situation": "counters",
+   "japanese": "焼き鳥を三本ください",
+   "hiragana": "やきとりを さんぼん ください",
+   "romaji": "Yakitori o sanbon kudasai",
+   "english": "Three yakitori skewers, please.",
+   "note": "After さん, ほん becomes ぼん.",
+   "use": "say",
+   "audio": "audio/240.mp3",
+   "split": "焼き鳥を 三本 ください"
+  },
+  {
+   "id": "241",
+   "situation": "counters",
+   "japanese": "傘が六本あります",
+   "hiragana": "かさが ろっぽん あります",
+   "romaji": "Kasa ga roppon arimasu",
+   "english": "There are six umbrellas.",
+   "note": "ろっぽん, as in Tokyo’s 六本木 (ろっぽんぎ).",
+   "use": "say",
+   "audio": "audio/241.mp3",
+   "split": "傘が 六本 あります"
+  },
+  {
+   "id": "242",
+   "situation": "counters",
+   "japanese": "鉛筆が八本あります",
+   "hiragana": "えんぴつが はっぽん あります",
+   "romaji": "Enpitsu ga happon arimasu",
+   "english": "There are eight pencils.",
+   "note": "はち shortens and ほん becomes ぽん: はっぽん. You may also hear はちほん.",
+   "use": "say",
+   "audio": "audio/242.mp3",
+   "split": "鉛筆が 八本 あります"
+  },
+  {
+   "id": "243",
+   "situation": "counters",
+   "japanese": "バラを十本ください",
+   "hiragana": "ばらを じゅっぽん ください",
+   "romaji": "Bara o juppon kudasai",
+   "english": "Ten roses, please.",
+   "note": "Flowers with stems are counted with 本. Some people say じっぽん.",
+   "use": "say",
+   "audio": "audio/243.mp3",
+   "split": "バラを 十本 ください"
+  },
+  {
+   "id": "244",
+   "situation": "counters",
+   "japanese": "ビールを何本買いましたか",
+   "hiragana": "びーるを なんぼん かいましたか",
+   "romaji": "Biiru o nanbon kaimashita ka",
+   "english": "How many bottles of beer did you buy?",
+   "note": "After なん, ほん becomes ぼん, just like 三本 (さんぼん). Cans are 本 too.",
+   "use": "say",
+   "audio": "audio/244.mp3",
+   "split": "ビールを 何本 買いましたか"
+  },
+  {
+   "id": "245",
+   "situation": "counters",
+   "japanese": "コーヒーを一杯飲みました",
+   "hiragana": "こーひーを いっぱい のみました",
+   "romaji": "Koohii o ippai nomimashita",
+   "english": "I had one cup of coffee.",
+   "note": "杯 counts cupfuls, glasses and bowls. It changes the way 本 does: いっぱい, さんばい, ろっぱい.",
+   "use": "say",
+   "audio": "audio/245.mp3",
+   "split": "コーヒーを 一杯 飲みました"
+  },
+  {
+   "id": "246",
+   "situation": "counters",
+   "japanese": "日本酒を二杯ください",
+   "hiragana": "にほんしゅを にはい ください",
+   "romaji": "Nihonshu o nihai kudasai",
+   "english": "Two glasses of sake, please.",
+   "note": "二杯 (にはい) is the drink in the glass. Two bottles would be 二本 (にほん).",
+   "use": "say",
+   "audio": "audio/246.mp3",
+   "split": "日本酒を 二杯 ください"
+  },
+  {
+   "id": "247",
+   "situation": "counters",
+   "japanese": "ご飯を三杯食べました",
+   "hiragana": "ごはんを さんばい たべました",
+   "romaji": "Gohan o sanbai tabemashita",
+   "english": "I ate three bowls of rice.",
+   "note": "After さん, はい becomes ばい.",
+   "use": "say",
+   "audio": "audio/247.mp3",
+   "split": "ご飯を 三杯 食べました"
+  },
+  {
+   "id": "248",
+   "situation": "counters",
+   "japanese": "何杯飲みましたか",
+   "hiragana": "なんばい のみましたか",
+   "romaji": "Nanbai nomimashita ka",
+   "english": "How many drinks did you have?",
+   "note": "After なん, はい becomes ばい, just like 三杯 (さんばい).",
+   "use": "say",
+   "audio": "audio/248.mp3",
+   "split": "何杯 飲みましたか"
+  }
+ ],
+ "counters": [
+  {
+   "id": "tsu",
+   "counter": "つ",
+   "name": "Things in general",
+   "things": "Anything without a counter you know, from one to ten",
+   "change": "These are the old Japanese numbers, so learn them one by one. Ten has no つ.",
+   "forms": [
+    {
+     "id": "k-tsu-1",
+     "n": 1,
+     "japanese": "一つ",
+     "hiragana": "ひとつ",
+     "audio": "audio/k-tsu-1.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-tsu-2",
+     "n": 2,
+     "japanese": "二つ",
+     "hiragana": "ふたつ",
+     "audio": "audio/k-tsu-2.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-tsu-3",
+     "n": 3,
+     "japanese": "三つ",
+     "hiragana": "みっつ",
+     "audio": "audio/k-tsu-3.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-tsu-4",
+     "n": 4,
+     "japanese": "四つ",
+     "hiragana": "よっつ",
+     "audio": "audio/k-tsu-4.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-tsu-5",
+     "n": 5,
+     "japanese": "五つ",
+     "hiragana": "いつつ",
+     "audio": "audio/k-tsu-5.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-tsu-6",
+     "n": 6,
+     "japanese": "六つ",
+     "hiragana": "むっつ",
+     "audio": "audio/k-tsu-6.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-tsu-7",
+     "n": 7,
+     "japanese": "七つ",
+     "hiragana": "ななつ",
+     "audio": "audio/k-tsu-7.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-tsu-8",
+     "n": 8,
+     "japanese": "八つ",
+     "hiragana": "やっつ",
+     "audio": "audio/k-tsu-8.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-tsu-9",
+     "n": 9,
+     "japanese": "九つ",
+     "hiragana": "ここのつ",
+     "audio": "audio/k-tsu-9.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-tsu-10",
+     "n": 10,
+     "japanese": "十",
+     "hiragana": "とお",
+     "audio": "audio/k-tsu-10.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-tsu-0",
+     "n": 0,
+     "japanese": "いくつ",
+     "hiragana": "いくつ",
+     "audio": "audio/k-tsu-0.mp3",
+     "odd": true
+    }
+   ]
+  },
+  {
+   "id": "nin",
+   "counter": "人",
+   "name": "People",
+   "things": "Friends, guests, anyone",
+   "change": "One and two are special, and four is よにん.",
+   "forms": [
+    {
+     "id": "k-nin-1",
+     "n": 1,
+     "japanese": "一人",
+     "hiragana": "ひとり",
+     "audio": "audio/k-nin-1.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-nin-2",
+     "n": 2,
+     "japanese": "二人",
+     "hiragana": "ふたり",
+     "audio": "audio/k-nin-2.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-nin-3",
+     "n": 3,
+     "japanese": "三人",
+     "hiragana": "さんにん",
+     "audio": "audio/k-nin-3.mp3"
+    },
+    {
+     "id": "k-nin-4",
+     "n": 4,
+     "japanese": "四人",
+     "hiragana": "よにん",
+     "audio": "audio/k-nin-4.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-nin-5",
+     "n": 5,
+     "japanese": "五人",
+     "hiragana": "ごにん",
+     "audio": "audio/k-nin-5.mp3"
+    },
+    {
+     "id": "k-nin-6",
+     "n": 6,
+     "japanese": "六人",
+     "hiragana": "ろくにん",
+     "audio": "audio/k-nin-6.mp3"
+    },
+    {
+     "id": "k-nin-7",
+     "n": 7,
+     "japanese": "七人",
+     "hiragana": "しちにん",
+     "audio": "audio/k-nin-7.mp3",
+     "also": "ななにん"
+    },
+    {
+     "id": "k-nin-8",
+     "n": 8,
+     "japanese": "八人",
+     "hiragana": "はちにん",
+     "audio": "audio/k-nin-8.mp3"
+    },
+    {
+     "id": "k-nin-9",
+     "n": 9,
+     "japanese": "九人",
+     "hiragana": "きゅうにん",
+     "audio": "audio/k-nin-9.mp3"
+    },
+    {
+     "id": "k-nin-10",
+     "n": 10,
+     "japanese": "十人",
+     "hiragana": "じゅうにん",
+     "audio": "audio/k-nin-10.mp3"
+    },
+    {
+     "id": "k-nin-0",
+     "n": 0,
+     "japanese": "何人",
+     "hiragana": "なんにん",
+     "audio": "audio/k-nin-0.mp3"
+    }
+   ]
+  },
+  {
+   "id": "ko",
+   "counter": "個",
+   "name": "Small, compact things",
+   "things": "Eggs, fruit, cakes, sweets, boxes",
+   "change": "One, six, eight and ten shorten.",
+   "forms": [
+    {
+     "id": "k-ko-1",
+     "n": 1,
+     "japanese": "一個",
+     "hiragana": "いっこ",
+     "audio": "audio/k-ko-1.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-ko-2",
+     "n": 2,
+     "japanese": "二個",
+     "hiragana": "にこ",
+     "audio": "audio/k-ko-2.mp3"
+    },
+    {
+     "id": "k-ko-3",
+     "n": 3,
+     "japanese": "三個",
+     "hiragana": "さんこ",
+     "audio": "audio/k-ko-3.mp3"
+    },
+    {
+     "id": "k-ko-4",
+     "n": 4,
+     "japanese": "四個",
+     "hiragana": "よんこ",
+     "audio": "audio/k-ko-4.mp3"
+    },
+    {
+     "id": "k-ko-5",
+     "n": 5,
+     "japanese": "五個",
+     "hiragana": "ごこ",
+     "audio": "audio/k-ko-5.mp3"
+    },
+    {
+     "id": "k-ko-6",
+     "n": 6,
+     "japanese": "六個",
+     "hiragana": "ろっこ",
+     "audio": "audio/k-ko-6.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-ko-7",
+     "n": 7,
+     "japanese": "七個",
+     "hiragana": "ななこ",
+     "audio": "audio/k-ko-7.mp3"
+    },
+    {
+     "id": "k-ko-8",
+     "n": 8,
+     "japanese": "八個",
+     "hiragana": "はっこ",
+     "audio": "audio/k-ko-8.mp3",
+     "odd": true,
+     "also": "はちこ"
+    },
+    {
+     "id": "k-ko-9",
+     "n": 9,
+     "japanese": "九個",
+     "hiragana": "きゅうこ",
+     "audio": "audio/k-ko-9.mp3"
+    },
+    {
+     "id": "k-ko-10",
+     "n": 10,
+     "japanese": "十個",
+     "hiragana": "じゅっこ",
+     "audio": "audio/k-ko-10.mp3",
+     "odd": true,
+     "also": "じっこ"
+    },
+    {
+     "id": "k-ko-0",
+     "n": 0,
+     "japanese": "何個",
+     "hiragana": "なんこ",
+     "audio": "audio/k-ko-0.mp3"
+    }
+   ]
+  },
+  {
+   "id": "mai",
+   "counter": "枚",
+   "name": "Flat things",
+   "things": "Tickets, paper, plates, shirts, photos",
+   "change": "Nothing changes. Say the number, then まい.",
+   "forms": [
+    {
+     "id": "k-mai-1",
+     "n": 1,
+     "japanese": "一枚",
+     "hiragana": "いちまい",
+     "audio": "audio/k-mai-1.mp3"
+    },
+    {
+     "id": "k-mai-2",
+     "n": 2,
+     "japanese": "二枚",
+     "hiragana": "にまい",
+     "audio": "audio/k-mai-2.mp3"
+    },
+    {
+     "id": "k-mai-3",
+     "n": 3,
+     "japanese": "三枚",
+     "hiragana": "さんまい",
+     "audio": "audio/k-mai-3.mp3"
+    },
+    {
+     "id": "k-mai-4",
+     "n": 4,
+     "japanese": "四枚",
+     "hiragana": "よんまい",
+     "audio": "audio/k-mai-4.mp3"
+    },
+    {
+     "id": "k-mai-5",
+     "n": 5,
+     "japanese": "五枚",
+     "hiragana": "ごまい",
+     "audio": "audio/k-mai-5.mp3"
+    },
+    {
+     "id": "k-mai-6",
+     "n": 6,
+     "japanese": "六枚",
+     "hiragana": "ろくまい",
+     "audio": "audio/k-mai-6.mp3"
+    },
+    {
+     "id": "k-mai-7",
+     "n": 7,
+     "japanese": "七枚",
+     "hiragana": "ななまい",
+     "audio": "audio/k-mai-7.mp3"
+    },
+    {
+     "id": "k-mai-8",
+     "n": 8,
+     "japanese": "八枚",
+     "hiragana": "はちまい",
+     "audio": "audio/k-mai-8.mp3"
+    },
+    {
+     "id": "k-mai-9",
+     "n": 9,
+     "japanese": "九枚",
+     "hiragana": "きゅうまい",
+     "audio": "audio/k-mai-9.mp3"
+    },
+    {
+     "id": "k-mai-10",
+     "n": 10,
+     "japanese": "十枚",
+     "hiragana": "じゅうまい",
+     "audio": "audio/k-mai-10.mp3"
+    },
+    {
+     "id": "k-mai-0",
+     "n": 0,
+     "japanese": "何枚",
+     "hiragana": "なんまい",
+     "audio": "audio/k-mai-0.mp3"
+    }
+   ]
+  },
+  {
+   "id": "hon",
+   "counter": "本",
+   "name": "Long, thin things",
+   "things": "Bottles, umbrellas, pens, skewers, flowers",
+   "change": "ぽん after one, six, eight and ten. ぼん after three and なん.",
+   "forms": [
+    {
+     "id": "k-hon-1",
+     "n": 1,
+     "japanese": "一本",
+     "hiragana": "いっぽん",
+     "audio": "audio/k-hon-1.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-hon-2",
+     "n": 2,
+     "japanese": "二本",
+     "hiragana": "にほん",
+     "audio": "audio/k-hon-2.mp3"
+    },
+    {
+     "id": "k-hon-3",
+     "n": 3,
+     "japanese": "三本",
+     "hiragana": "さんぼん",
+     "audio": "audio/k-hon-3.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-hon-4",
+     "n": 4,
+     "japanese": "四本",
+     "hiragana": "よんほん",
+     "audio": "audio/k-hon-4.mp3"
+    },
+    {
+     "id": "k-hon-5",
+     "n": 5,
+     "japanese": "五本",
+     "hiragana": "ごほん",
+     "audio": "audio/k-hon-5.mp3"
+    },
+    {
+     "id": "k-hon-6",
+     "n": 6,
+     "japanese": "六本",
+     "hiragana": "ろっぽん",
+     "audio": "audio/k-hon-6.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-hon-7",
+     "n": 7,
+     "japanese": "七本",
+     "hiragana": "ななほん",
+     "audio": "audio/k-hon-7.mp3"
+    },
+    {
+     "id": "k-hon-8",
+     "n": 8,
+     "japanese": "八本",
+     "hiragana": "はっぽん",
+     "audio": "audio/k-hon-8.mp3",
+     "odd": true,
+     "also": "はちほん"
+    },
+    {
+     "id": "k-hon-9",
+     "n": 9,
+     "japanese": "九本",
+     "hiragana": "きゅうほん",
+     "audio": "audio/k-hon-9.mp3"
+    },
+    {
+     "id": "k-hon-10",
+     "n": 10,
+     "japanese": "十本",
+     "hiragana": "じゅっぽん",
+     "audio": "audio/k-hon-10.mp3",
+     "odd": true,
+     "also": "じっぽん"
+    },
+    {
+     "id": "k-hon-0",
+     "n": 0,
+     "japanese": "何本",
+     "hiragana": "なんぼん",
+     "audio": "audio/k-hon-0.mp3",
+     "odd": true
+    }
+   ]
+  },
+  {
+   "id": "hai",
+   "counter": "杯",
+   "name": "Cupfuls and bowlfuls",
+   "things": "Coffee, beer, sake, rice, ramen",
+   "change": "The same changes as 本: ぱい after one, six, eight and ten, ばい after three and なん.",
+   "forms": [
+    {
+     "id": "k-hai-1",
+     "n": 1,
+     "japanese": "一杯",
+     "hiragana": "いっぱい",
+     "audio": "audio/k-hai-1.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-hai-2",
+     "n": 2,
+     "japanese": "二杯",
+     "hiragana": "にはい",
+     "audio": "audio/k-hai-2.mp3"
+    },
+    {
+     "id": "k-hai-3",
+     "n": 3,
+     "japanese": "三杯",
+     "hiragana": "さんばい",
+     "audio": "audio/k-hai-3.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-hai-4",
+     "n": 4,
+     "japanese": "四杯",
+     "hiragana": "よんはい",
+     "audio": "audio/k-hai-4.mp3"
+    },
+    {
+     "id": "k-hai-5",
+     "n": 5,
+     "japanese": "五杯",
+     "hiragana": "ごはい",
+     "audio": "audio/k-hai-5.mp3"
+    },
+    {
+     "id": "k-hai-6",
+     "n": 6,
+     "japanese": "六杯",
+     "hiragana": "ろっぱい",
+     "audio": "audio/k-hai-6.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-hai-7",
+     "n": 7,
+     "japanese": "七杯",
+     "hiragana": "ななはい",
+     "audio": "audio/k-hai-7.mp3"
+    },
+    {
+     "id": "k-hai-8",
+     "n": 8,
+     "japanese": "八杯",
+     "hiragana": "はっぱい",
+     "audio": "audio/k-hai-8.mp3",
+     "odd": true
+    },
+    {
+     "id": "k-hai-9",
+     "n": 9,
+     "japanese": "九杯",
+     "hiragana": "きゅうはい",
+     "audio": "audio/k-hai-9.mp3"
+    },
+    {
+     "id": "k-hai-10",
+     "n": 10,
+     "japanese": "十杯",
+     "hiragana": "じゅっぱい",
+     "audio": "audio/k-hai-10.mp3",
+     "odd": true,
+     "also": "じっぱい"
+    },
+    {
+     "id": "k-hai-0",
+     "n": 0,
+     "japanese": "何杯",
+     "hiragana": "なんばい",
+     "audio": "audio/k-hai-0.mp3",
+     "odd": true
+    }
+   ]
   }
  ]
 }
