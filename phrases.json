@@ -2,7 +2,7 @@
  "title": "Everyday Japanese phrases",
  "version": 3,
  "language": "ja-JP",
- "count": 248,
+ "count": 250,
  "fields": {
   "id": "Fixed number of the phrase; it never changes, so numbers are not in order within a situation",
   "japanese": "Normal written form, with kanji",
@@ -19,7 +19,7 @@
    "id": "greetings",
    "name": "Greetings",
    "name_ja": "あいさつ",
-   "count": 13
+   "count": 15
   },
   {
    "id": "courtesy",
@@ -248,6 +248,30 @@
    "note": "Said when the work is finished or someone goes home.",
    "use": "say",
    "audio": "audio/152.mp3"
+  },
+  {
+   "id": "249",
+   "situation": "greetings",
+   "japanese": "良いお年を",
+   "hiragana": "よい おとしを",
+   "romaji": "Yoi otoshi o",
+   "english": "Have a good New Year. (parting in December)",
+   "note": "Said when you part, from mid-December to the 30th. On the 31st it is strictly too late, but many people still say it. To someone senior, say it in full: 良いお年をお迎えください (よいおとしをおむかえください).",
+   "use": "say",
+   "audio": "audio/249.mp3",
+   "split": "良い お年を"
+  },
+  {
+   "id": "250",
+   "situation": "greetings",
+   "japanese": "あけましておめでとうございます",
+   "hiragana": "あけまして おめでとうございます",
+   "romaji": "Akemashite omedetou gozaimasu",
+   "english": "Happy New Year! (from 1 January)",
+   "note": "From 1 January until about the 7th, never before midnight. Often followed by 今年もよろしくお願いします (ことしもよろしくおねがいします). With friends, あけましておめでとう.",
+   "use": "say",
+   "audio": "audio/250.mp3",
+   "split": "あけまして おめでとう ございます"
   },
   {
    "id": "012",

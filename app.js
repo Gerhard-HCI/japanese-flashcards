@@ -419,7 +419,7 @@ ${on ? `<div class="acts"><button data-act="syncnow">Sync now</button><button da
   let shown = SRS.dayKey(Date.now());
   document.addEventListener("visibilitychange", () => { const d = SRS.dayKey(Date.now()); if (!document.hidden && !session && d !== shown && page() === "home") { shown = d; home(); } });
 
-  fetch("phrases.json?v=9").then((r) => { if (!r.ok) throw 0; return r.json(); }).then((d) => {
+  fetch("phrases.json?v=10").then((r) => { if (!r.ok) throw 0; return r.json(); }).then((d) => {
     phrases = d.phrases; groups = d.situations.filter((g) => phrases.some((p) => p.situation === g.id));
     counters = d.counters || [];
     phrases.concat(...counters.map((c) => c.forms)).forEach((p) => { byId[p.id] = p; });
