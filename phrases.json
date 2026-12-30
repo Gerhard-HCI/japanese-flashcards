@@ -2,7 +2,7 @@
  "title": "Everyday Japanese phrases",
  "version": 3,
  "language": "ja-JP",
- "count": 250,
+ "count": 254,
  "fields": {
   "id": "Fixed number of the phrase; it never changes, so numbers are not in order within a situation",
   "japanese": "Normal written form, with kanji",
@@ -44,6 +44,12 @@
    "name": "Meeting people and small talk",
    "name_ja": "自己紹介と世間話",
    "count": 20
+  },
+  {
+   "id": "explaining",
+   "name": "Explaining with なんです",
+   "name_ja": "説明の「んです」",
+   "count": 4
   },
   {
    "id": "home",
@@ -1126,6 +1132,53 @@
    "use": "say",
    "audio": "audio/175.mp3",
    "split": "週末は 何を しましたか"
+  },
+  {
+   "id": "251",
+   "situation": "explaining",
+   "japanese": "ぼくは体育の先生なんです",
+   "hiragana": "ぼくは たいいくの せんせいなんです",
+   "romaji": "Boku wa taiiku no sensei nan desu",
+   "english": "You see, I'm a PE teacher.",
+   "note": "なんです explains, where です only states. It answers an unspoken “why?”, perhaps after someone says you look fit. Use なんです after a noun or な-adjective. To introduce yourself for the first time, plain です is safer.",
+   "use": "say",
+   "audio": "audio/251.mp3",
+   "split": "ぼくは 体育の 先生なんです"
+  },
+  {
+   "id": "252",
+   "situation": "explaining",
+   "japanese": "明日は仕事なんです",
+   "hiragana": "あしたは しごとなんです",
+   "romaji": "Ashita wa shigoto nan desu",
+   "english": "I have work tomorrow. (giving the reason)",
+   "note": "It gives the reason: that's why I can't come. 仕事 is a noun, so it takes なんです.",
+   "use": "say",
+   "audio": "audio/252.mp3",
+   "split": "明日は 仕事なんです"
+  },
+  {
+   "id": "253",
+   "situation": "explaining",
+   "japanese": "どうしたんですか",
+   "hiragana": "どうしたんですか",
+   "romaji": "Doushita n desu ka",
+   "english": "What happened? (asking for an explanation)",
+   "note": "For when you can see that something is wrong or unusual. After a verb or い-adjective it is んです, without な.",
+   "use": "say",
+   "audio": "audio/253.mp3"
+  },
+  {
+   "id": "254",
+   "situation": "explaining",
+   "japanese": "予約したいんですが…",
+   "hiragana": "よやく したいんですが…",
+   "romaji": "Yoyaku shitai n desu ga",
+   "english": "I'd like to book, so… (leading into a request)",
+   "note": "んですが gives the background and leaves the request open, so the other person can help. したい works like an い-adjective, so it takes んです. More formal: 予約したいのですが.",
+   "use": "say",
+   "audio": "audio/254.mp3",
+   "split": "予約 したいんですが…"
   },
   {
    "id": "063",
